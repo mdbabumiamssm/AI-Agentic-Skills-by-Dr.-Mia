@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-21T13:46:00.322770+00:00",
+  "generated_at": "2026-12-01T14:25:40.397254+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 762,
+  "total_skills": 772,
   "total_errors": 21,
   "skills": [
     {
@@ -328,6 +328,29 @@
       "relative_path": "AI_Providers/AwsAgentToolkitIntegration_Agent/SKILL.md",
       "last_modified": "2026-11-10T15:19:47.518576+00:00",
       "body_length": 8731,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "aws-agent-toolkit",
+      "description": "Select and configure official AWS Agent Toolkit MCP servers, skills, and plugins for supported agents, validate scoped AWS access, and troubleshoot deployment workflows.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/AI_Providers/AwsAgentToolkit_Agent/SKILL.md",
+      "relative_path": "AI_Providers/AwsAgentToolkit_Agent/SKILL.md",
+      "last_modified": "2026-12-01T14:23:06.706753+00:00",
+      "body_length": 8851,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -1033,6 +1056,29 @@
       ]
     },
     {
+      "name": "deep-research-knowledge-coverage-evaluation",
+      "description": "Evaluate deep research reports using knowledge trees, evidence-grounded relation rubrics, and separate breadth and depth scores, with leakage checks and explicit limits on Wikipedia-derived coverage.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/DeepResearchKnowledgeCoverageEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/DeepResearchKnowledgeCoverageEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-11-27T13:26:25.765553+00:00",
+      "body_length": 10269,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "deep-research-swarm",
       "description": "Multi-agent research literature analysis",
       "tool_type": "",
@@ -1534,6 +1580,30 @@
       ]
     },
     {
+      "name": "langfuse-agent-observability-evaluation",
+      "description": "Instrument agents with Langfuse OpenTelemetry tracing, inspect execution failures, run dataset evaluations, and compare prompt versions with reproducible evidence.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/LangfuseAgentObservabilityEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/LangfuseAgentObservabilityEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-11-27T13:29:00.355954+00:00",
+      "body_length": 8536,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Bounded execution workflow",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "latent-adversarial-multiturn-detector",
       "description": "Detect covert multi-turn prompt injection by probing residual-stream activations for \"adversarial restlessness\" trajectory signatures that text-level filters miss.",
       "tool_type": "",
@@ -1902,6 +1972,30 @@
         "Workflow",
         "When to Use",
         "Output Requirements"
+      ]
+    },
+    {
+      "name": "ratel-agent-trace-evaluation",
+      "description": "Use self-hosted Ratel to ingest agent traces, investigate failures in observed production sessions, and evaluate proposed fixes before making evidence-based release decisions.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/RatelAgentTraceEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/RatelAgentTraceEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-11-25T16:29:52.618872+00:00",
+      "body_length": 11297,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Workflow",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -2495,8 +2589,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-11-15T14:45:34.711500+00:00",
-      "body_length": 66345,
+      "last_modified": "2026-11-30T15:36:04.266209+00:00",
+      "body_length": 68677,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3093,8 +3187,8 @@
       ],
       "file_path": "Skills/Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
       "relative_path": "Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
-      "last_modified": "2026-08-25T17:42:01.846070+00:00",
-      "body_length": 17105,
+      "last_modified": "2026-11-30T15:36:52.103703+00:00",
+      "body_length": 20307,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -7502,6 +7596,31 @@
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "single-cell-foundation-model-data-selection",
+      "description": "Compare pretraining dataset size and diversity for single-cell foundation models using scFM-dataselection notebooks, population separation, and zero-shot versus fine-tuned evaluation.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
+      "relative_path": "Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
+      "last_modified": "2026-11-27T13:30:18.833945+00:00",
+      "body_length": 12744,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Execution Scope and Compute Requirements",
+        "Bounded Workflow and Acceptance Checks",
         "Inputs / Outputs",
         "References"
       ]
@@ -12973,6 +13092,29 @@
       ]
     },
     {
+      "name": "llm-routeability-audit",
+      "description": "Audit existing benchmark-by-model scores for routing headroom, tied best outcomes, and gains over the single best model before interpreting LLM router comparisons.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/LlmRouteabilityAudit_Agent/SKILL.md",
+      "relative_path": "LLM_Research/LlmRouteabilityAudit_Agent/SKILL.md",
+      "last_modified": "2026-11-26T15:37:32.940144+00:00",
+      "body_length": 8574,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "rag-counterfactual-provenance-auditing",
       "description": "Audit whether cited RAG claims respond to retrieved evidence using controlled factual substitutions, repeated generation, and unchanged-context controls, while separating citation support from provenance.",
       "tool_type": "",
@@ -13011,7 +13153,7 @@
       ],
       "file_path": "Skills/LLM_Research/SkillGuidedAgentPostTraining_Agent/SKILL.md",
       "relative_path": "LLM_Research/SkillGuidedAgentPostTraining_Agent/SKILL.md",
-      "last_modified": "2026-11-21T13:42:02.464604+00:00",
+      "last_modified": "2026-11-21T13:46:01.905252+00:00",
       "body_length": 8062,
       "capabilities": [
         "Overview",
@@ -15099,6 +15241,29 @@
         "Special Considerations",
         "FDA-Cleared ctDNA Tests",
         "Author"
+      ]
+    },
+    {
+      "name": "bioscore-pathology-foundation-model-evaluation",
+      "description": "Evaluate cell-identity representations in pathology image encoders using sparse autoencoders and matched spatial transcriptomics, with BioScore comparisons and per-identity interpretation.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
+      "relative_path": "Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-11-26T15:34:35.543294+00:00",
+      "body_length": 6641,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -18965,6 +19130,29 @@
       ]
     },
     {
+      "name": "skillshare-cross-agent-synchronization",
+      "description": "Configure canonical skill sources and synchronize supported AI CLI installations with Skillshare, including conflict review, audits, and recovery from failed synchronization.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/SkillshareCrossAgentSynchronization_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/SkillshareCrossAgentSynchronization_Agent/SKILL.md",
+      "last_modified": "2026-12-01T14:22:08.694443+00:00",
+      "body_length": 10232,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "waza-agent-skill-evaluation",
       "description": "Evaluate agent workflows, custom agents, and skills with Waza using representative scenarios, deterministic checks, model-based graders, inspectable evidence, and CI regression gates.",
       "tool_type": "",
@@ -19033,6 +19221,30 @@
         "Workflow",
         "Example Usage",
         "Guardrails"
+      ]
+    },
+    {
+      "name": "coding-agent-unneeded-edit-audit",
+      "description": "Audit coding-agent patches for test-relative unnecessary edits using trajectory attribution and individual block reversions, separating code necessity from patch size.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Software_Engineering/CodingAgentUnneededEditAudit_Agent/SKILL.md",
+      "relative_path": "Software_Engineering/CodingAgentUnneededEditAudit_Agent/SKILL.md",
+      "last_modified": "2026-11-26T15:36:39.010921+00:00",
+      "body_length": 7593,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Execution budget and completion",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -19558,6 +19770,29 @@
         "Fix Gene-Protein-Reaction Rules",
         "Annotation Standards",
         "Related Skills"
+      ]
+    },
+    {
+      "name": "scatter-spatial-cell-state-deconvolution",
+      "description": "Use SCATTER to separate cell-type composition from within-cell-type spatial expression variation using mixed spatial counts, coordinates, and an annotated single-cell reference.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Transcriptomics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "relative_path": "Transcriptomics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "last_modified": "2026-11-27T13:27:19.651790+00:00",
+      "body_length": 8373,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
