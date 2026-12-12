@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:25:40.397254+00:00",
+  "generated_at": "2026-12-12T02:08:32.510960+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 772,
+  "total_skills": 795,
   "total_errors": 21,
   "skills": [
     {
@@ -349,7 +349,7 @@
       ],
       "file_path": "Skills/AI_Providers/AwsAgentToolkit_Agent/SKILL.md",
       "relative_path": "AI_Providers/AwsAgentToolkit_Agent/SKILL.md",
-      "last_modified": "2026-12-01T14:23:06.706753+00:00",
+      "last_modified": "2026-12-01T14:25:41.854396+00:00",
       "body_length": 8851,
       "capabilities": [
         "Overview",
@@ -788,6 +788,29 @@
       ]
     },
     {
+      "name": "agentopt-cost-quality-optimization",
+      "description": "Evaluate complete model assignments across agent roles with AgentOpt, compare quality and deployment cost under a search budget, and validate Pareto candidates on held-out tasks.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentoptCostQualityOptimization_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentoptCostQualityOptimization_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:05:35.090965+00:00",
+      "body_length": 8017,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "agno-operations-2026",
       "description": "Build and operate Agno agents, teams, and workflows with state, tools, memory, knowledge, approvals, and production runtime patterns. Use when you want a Python-first agent runtime that tightly connects build-time orchestration to production serving.",
       "tool_type": "",
@@ -832,6 +855,57 @@
       ]
     },
     {
+      "name": "amphionlive-full-duplex-voice-agents",
+      "description": "Set up and validate AmphionLive voice agents that combine continuous spoken interaction with asynchronous backend tasks, interruptions, and typed corrections.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AmphionliveFullDuplexVoiceAgents_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AmphionliveFullDuplexVoiceAgents_Agent/SKILL.md",
+      "last_modified": "2026-12-10T02:03:34.371845+00:00",
+      "body_length": 9623,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Supported interfaces",
+        "Workflow and completion criteria",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "assay-agent-harness-edit-evaluation",
+      "description": "Evaluate prompt, tool, memory, and control-flow edits using failure localization, activation checks, paired counterfactual runs, and held-out confirmation.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AssayAgentHarnessEditEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AssayAgentHarnessEditEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:06:34.019203+00:00",
+      "body_length": 8666,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Engineering execution safeguards",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "autonomous-research-benchmarking",
       "description": "Set up and assess autonomous language-model research using Auto-Research Arena principles, separating admissibility, target improvement, resource budgets, and independently validated scientific progress.",
       "tool_type": "",
@@ -846,6 +920,29 @@
       "relative_path": "Agentic_AI/AutonomousResearchBenchmarking_Agent/SKILL.md",
       "last_modified": "2026-10-27T15:15:32.623192+00:00",
       "body_length": 8291,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "autonomous-research-system-evaluation",
+      "description": "Evaluate autonomous code optimization systems under fixed budgets, separating continual learning, idea diversity, and collaboration gains through reproducible baselines and independent verification.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AutonomousResearchSystemEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AutonomousResearchSystemEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-11T02:03:34.713716+00:00",
+      "body_length": 10525,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -901,6 +998,29 @@
       ]
     },
     {
+      "name": "clean-state-agent-tool-authorization",
+      "description": "Design and test clean-state authorization for agent tool calls, separating untrusted observations from authority and binding approvals to exact arguments.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/CleanStateAgentToolAuthorization_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/CleanStateAgentToolAuthorization_Agent/SKILL.md",
+      "last_modified": "2026-12-11T02:09:00.353241+00:00",
+      "body_length": 8711,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "collaborative-agent-reasoning-engineering",
       "description": "Design domain AI agents through CARE stage gates with SMEs, developers, helper agents, reviewable specs, reasoning policies, tools, and evaluations.",
       "tool_type": "",
@@ -919,6 +1039,30 @@
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "companyos-agent-workspace-operations",
+      "description": "Deploy and verify CompanyOS agent workspaces, configure model providers and connectors, and version shared skills and memory using documented Git workflows.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/CompanyosAgentWorkspaceOperations_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/CompanyosAgentWorkspaceOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:33:44.997064+00:00",
+      "body_length": 8939,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Bounded execution workflow",
         "Inputs / Outputs",
         "References"
       ]
@@ -946,6 +1090,29 @@
         "Confirmed method rules",
         "Operational workflow",
         "Evaluation against trajectory-only judgments",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "computer-use-action-preference-evaluation",
+      "description": "Evaluate computer-use action preferences using teacher continuation comparisons, observation-only student inputs, task-success checks, and inference-cost accounting.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/ComputerUseActionPreferenceEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/ComputerUseActionPreferenceEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-09T02:03:40.067538+00:00",
+      "body_length": 9670,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
         "Inputs / Outputs",
         "References"
       ]
@@ -1312,6 +1479,30 @@
       ]
     },
     {
+      "name": "experiential-agent-memory",
+      "description": "Convert completed agent task trajectories into reusable textual lessons with provenance, retrieve relevant experience, and evaluate transfer on held-out tasks.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/ExperientialAgentMemory_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/ExperientialAgentMemory_Agent/SKILL.md",
+      "last_modified": "2026-12-04T14:18:00.896498+00:00",
+      "body_length": 9110,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Bounded execution workflow",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "falsification-gated-agent-memory",
       "description": "Evaluate experience-derived agent lessons as scoped hypotheses using verifier-backed transfer, falsification, and regression probes before admitting versioned updates into persistent memory.",
       "tool_type": "",
@@ -1459,6 +1650,31 @@
         "Workflow",
         "When to Use",
         "Output Requirements"
+      ]
+    },
+    {
+      "name": "grounded-computer-use-policy-evaluation",
+      "description": "Audit computer-use actions against visible screen evidence, design counterfactual grounding evaluations, and assess Grounded Policy Learning using sensitivity, task completion, and invalid-action measures.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/GroundedComputerUsePolicyEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/GroundedComputerUsePolicyEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-03T14:47:40.735749+00:00",
+      "body_length": 10140,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Bounded workflow",
+        "Interpretation and stopping rules",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -1670,6 +1886,29 @@
       ]
     },
     {
+      "name": "long-horizon-agent-memory-evaluation",
+      "description": "Evaluate long-horizon agent memory with late-bound counterfactual probes, matched resource budgets, and paired state-and-action scoring to distinguish availability, readout, and execution failures.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/LongHorizonAgentMemoryEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/LongHorizonAgentMemoryEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-11T02:04:57.145589+00:00",
+      "body_length": 8391,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "mcp-registry-2026",
       "description": "Design and curate Model Context Protocol tool surfaces, server registries, and shared resource access. Use when agents need portable tool/resource interoperability across clients, runtimes, or providers.",
       "tool_type": "",
@@ -1777,6 +2016,55 @@
       ]
     },
     {
+      "name": "multi-agent-handoff-constraint-validation",
+      "description": "Capture shared user constraints, preserve conditional permissions across agent handoffs, and validate merged plans against joint requirements using a single-context baseline.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/MultiAgentHandoffConstraintValidation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/MultiAgentHandoffConstraintValidation_Agent/SKILL.md",
+      "last_modified": "2026-12-03T14:51:33.344565+00:00",
+      "body_length": 11981,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Evidence boundary",
+        "Workflow",
+        "Interaction tests and design evaluation",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "multi-surface-agent-security-evaluation",
+      "description": "Evaluate authorized agent prompt-injection risks across individual and combined input surfaces, map trust boundaries, and compare mitigations against normal task performance.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/MultiSurfaceAgentSecurityEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/MultiSurfaceAgentSecurityEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-03T14:48:54.695905+00:00",
+      "body_length": 10750,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "multi-turn-coding-agent-evaluation",
       "description": "Evaluate coding agents with SWE-DIVE dynamic user simulation, conversation validation, retained transcripts, and final code tests under matched interaction and resource budgets.",
       "tool_type": "",
@@ -1839,6 +2127,29 @@
       "capabilities": [
         "Workflow",
         "Output Requirements"
+      ]
+    },
+    {
+      "name": "nethack-long-horizon-agent-evaluation",
+      "description": "Evaluate long-horizon agents in NetHack+ with controlled difficulty, checkpointed exploration, balanced progression metrics, and separate throughput measurements.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/NethackLongHorizonAgentEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/NethackLongHorizonAgentEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-04T14:19:49.911948+00:00",
+      "body_length": 9096,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -2158,6 +2469,31 @@
         "Executable application example",
         "Extend loading and tool registration",
         "Handle context and failures",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "stateful-agent-runtime-protection",
+      "description": "Design and evaluate runtime protection for tool-using agents by preserving task restrictions, tracking source-tagged execution state, scoring typed risk signals, and applying configurable enforcement rules.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/StatefulAgentRuntimeProtection_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/StatefulAgentRuntimeProtection_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:30:49.057919+00:00",
+      "body_length": 9371,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Execution workflow",
+        "Measurement and acceptance",
         "Inputs / Outputs",
         "References"
       ]
@@ -2589,8 +2925,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-11-30T15:36:04.266209+00:00",
-      "body_length": 68677,
+      "last_modified": "2026-12-02T14:33:38.321141+00:00",
+      "body_length": 72806,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3048,6 +3384,29 @@
       ]
     },
     {
+      "name": "evidence-grounded-procedure-coding-graphs",
+      "description": "Design and audit research prototypes that ground procedure coding in quoted operative-note evidence, constrained guideline-graph navigation, deterministic rules, and targeted documentation queries.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/EvidenceGroundedProcedureCodingGraphs_Agent/SKILL.md",
+      "relative_path": "Clinical/EvidenceGroundedProcedureCodingGraphs_Agent/SKILL.md",
+      "last_modified": "2026-12-09T02:04:34.044489+00:00",
+      "body_length": 8149,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "gastroenterology-llm-clinical-practice",
       "description": "Support evidence-grounded use of LLMs in gastroenterology clinical practice, including endoscopy, IBD, hepatology, triage, documentation, and patient education.",
       "tool_type": "",
@@ -3118,6 +3477,29 @@
       ]
     },
     {
+      "name": "medlean-formal-care-plan-verification",
+      "description": "Audit oncology care-plan assumptions, missing prerequisites, and mandatory duties through a MedLean-informed Lean 4 and Z3 research workflow with traceable verification results.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "relative_path": "Clinical/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "last_modified": "2026-12-04T14:20:48.558680+00:00",
+      "body_length": 7705,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "microsoft-prior-auth-multi-agent-accelerator",
       "description": "Guide payer-side prior authorization review using Microsoft Azure multi-agent patterns, Foundry-hosted agents, MCP healthcare data access, audit trails, and human oversight.",
       "tool_type": "",
@@ -3130,8 +3512,8 @@
       ],
       "file_path": "Skills/Clinical/MicrosoftPriorAuthMultiAgentAccelerator_Agent/SKILL.md",
       "relative_path": "Clinical/MicrosoftPriorAuthMultiAgentAccelerator_Agent/SKILL.md",
-      "last_modified": "2026-07-19T03:07:29.999712+00:00",
-      "body_length": 4345,
+      "last_modified": "2026-12-08T02:03:36.904122+00:00",
+      "body_length": 7115,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3187,7 +3569,7 @@
       ],
       "file_path": "Skills/Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
       "relative_path": "Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
-      "last_modified": "2026-11-30T15:36:52.103703+00:00",
+      "last_modified": "2026-12-01T14:25:41.855396+00:00",
       "body_length": 20307,
       "capabilities": [
         "Overview",
@@ -3450,6 +3832,29 @@
       ]
     },
     {
+      "name": "trial-registry-point-in-time-forecasting",
+      "description": "Reconstruct quarterly clinical trial registry snapshots from public revisions and compare static versus historical features for leakage-aware forecasts of completion and early-stopping reports.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/TrialRegistryPointInTimeForecasting_Agent/SKILL.md",
+      "relative_path": "Clinical/TrialRegistryPointInTimeForecasting_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:31:50.367957+00:00",
+      "body_length": 10075,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "trial-eligibility-agent",
       "description": "Parse trial protocols and patient data to produce criterion-level MET/NOT/UNKNOWN determinations with evidence and gaps for clinical trial screening tasks.",
       "tool_type": "",
@@ -3576,6 +3981,29 @@
         "Workflow",
         "Example Usage",
         "Guardrails"
+      ]
+    },
+    {
+      "name": "multiplicity-aware-data-agent-analysis",
+      "description": "Audit SQL subgroup searches with a complete hypothesis ledger, separate exploration from confirmation, and report multiplicity-adjusted evidence without suppressing valid discoveries.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Data_Science/MultiplicityAwareDataAgentAnalysis_Agent/SKILL.md",
+      "relative_path": "Data_Science/MultiplicityAwareDataAgentAnalysis_Agent/SKILL.md",
+      "last_modified": "2026-12-11T02:06:18.989468+00:00",
+      "body_length": 10006,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -13023,6 +13451,29 @@
       ]
     },
     {
+      "name": "anytime-valid-paired-llm-evaluation",
+      "description": "Design sequential paired LLM evaluations with task-level evidence, predictable generation depth, cost-aware allocation, and anytime-valid stopping.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/AnytimeValidPairedLlmEvaluation_Agent/SKILL.md",
+      "relative_path": "LLM_Research/AnytimeValidPairedLlmEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:04:42.568721+00:00",
+      "body_length": 7575,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "attention-gated-prompt-injection-defense",
       "description": "Design and evaluate Heads of Security attention gates for prompt injection research, covering token trust boundaries, gate training, adaptive attacks, and utility regression checks.",
       "tool_type": "",
@@ -13106,6 +13557,29 @@
       "relative_path": "LLM_Research/LlmRouteabilityAudit_Agent/SKILL.md",
       "last_modified": "2026-11-26T15:37:32.940144+00:00",
       "body_length": 8574,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "plaid-instruction-following-evaluation",
+      "description": "Evaluate instruction following using PLAIDEval-style constraint-controlled cases, uniform verifiers, and split-level reporting, including reasoning directives, in-context examples, and unsatisfiable requests.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/PlaidInstructionFollowingEvaluation_Agent/SKILL.md",
+      "relative_path": "LLM_Research/PlaidInstructionFollowingEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-04T14:18:50.241238+00:00",
+      "body_length": 6911,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -14915,6 +15389,32 @@
         "Special Considerations",
         "Clinical Decision Support",
         "Author"
+      ]
+    },
+    {
+      "name": "medlean-formal-care-plan-verification",
+      "description": "Audit oncology care plans against provenance-tracked formal rules using a MedLean-oriented workflow for missing evidence, contraindications, mandatory duties, and clinician review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Oncology/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "relative_path": "Oncology/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:28:53.315847+00:00",
+      "body_length": 8180,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "Required inputs",
+        "Required output",
+        "Evaluation boundary",
+        "References"
       ]
     },
     {
@@ -19084,6 +19584,29 @@
       ]
     },
     {
+      "name": "reference-free-skill-evolution",
+      "description": "Critique professional task trajectories, propose reusable skills, and assess updates without reference answers, using fallible model judgments and held-out review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/ReferenceFreeSkillEvolution_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/ReferenceFreeSkillEvolution_Agent/SKILL.md",
+      "last_modified": "2026-12-10T02:04:38.200591+00:00",
+      "body_length": 7442,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "refero-design-research-skill",
       "description": "Research-first UI design skill for using Refero MCP to study real app screens and flows before making product design decisions.",
       "tool_type": "",
@@ -19142,8 +19665,31 @@
       ],
       "file_path": "Skills/Skills_Automation/SkillshareCrossAgentSynchronization_Agent/SKILL.md",
       "relative_path": "Skills_Automation/SkillshareCrossAgentSynchronization_Agent/SKILL.md",
-      "last_modified": "2026-12-01T14:22:08.694443+00:00",
+      "last_modified": "2026-12-01T14:25:41.855396+00:00",
       "body_length": 10232,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "skillshield-agent-skill-screening",
+      "description": "Screen candidate agent skills with SkillShield for prompt-injection, data-exfiltration, and malicious-payload patterns; review evidence and record reproducible pre-installation or CI decisions.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:07:20.947367+00:00",
+      "body_length": 7241,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
