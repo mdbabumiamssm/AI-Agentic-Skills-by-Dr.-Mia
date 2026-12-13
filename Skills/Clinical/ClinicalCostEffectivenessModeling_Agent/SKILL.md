@@ -74,6 +74,8 @@ Do not use the model as a substitute for clinical judgment, budget-impact analys
 
 15. **Maintain an audit trail and human review gate.** Version the model specification, input table, code or formulas, random seed, run configuration, outputs, and change log. Require named clinical, economic, and data review as appropriate before decision use. Record reviewer comments, unresolved issues, conflicts of interest, and approval status; stop and label the analysis exploratory if required evidence or review is missing.
 
+16. **Classify and evaluate machine learning and AI applications.** Identify each role in the evaluation: simulation surrogates, uncertainty and value-of-information analysis, outcome or utility prediction, causal inference and treatment selection across heterogeneous populations, or model replication and implementation (including adaptation, parameter extraction, and code generation). Map each prediction to its time horizon, transformation, and receiving model parameter or equation. Check calibration against observed outcomes across prediction ranges and assess transportability in independent data from the target setting when available. Test plausible miscalibration scenarios and propagate prediction uncertainty through PSA using joint draws from refitted models when supported. Compare incremental costs, QALYs, NMB, and strategy rankings with a conventional specification under the same assumptions.
+
 For a rapid execution, proceed in this order: validate the decision question and minimum inputs; build the base case; run deterministic checks; add PSA only when uncertainty inputs are defensible; perform calibration or external validation only when independent targets exist; then produce the audit package. If the available inputs cannot support a valid result within the time box, return a model plan, evidence gaps, and a clearly labeled non-decision-grade status instead of fabricating completion.
 
 ## Inputs / Outputs
@@ -105,3 +107,4 @@ Minimum viable inputs are a defined population, at least two alternatives, a per
 ## References
 
 - Kamalmaz A, Villarroya C, Mayer MA, Leis A, Garcia-Alzorriz E, et al. “Cost-effectiveness analysis of resective epilepsy surgery in drug-resistant patients: an artificial intelligence data modeling.” *Epilepsy & Behavior*. 2026;180:111027. [PubMed PMID 41946095](https://pubmed.ncbi.nlm.nih.gov/41946095/)
+- Daghash H, Kernohan A, Meinert E, Sagoo GS. “Machine Learning and Artificial Intelligence in Health Economic Evaluations: A Scoping Review.” *PharmacoEconomics*. 2026 Dec 10. [PubMed PMID 43165063](https://pubmed.ncbi.nlm.nih.gov/43165063/)

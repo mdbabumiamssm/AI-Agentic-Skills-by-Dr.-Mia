@@ -46,6 +46,7 @@ This skill helps an agent browse, vet, and wire up biomedical Model Context Prot
 4. **Stack assembly** — Produce a minimal client configuration (JSON snippet for Claude Desktop / Claude Code / generic MCP host) that wires the selected servers into the agent runtime.
 5. **Compliance & safety check** — Flag servers that proxy clinical/PHI data, call paid APIs, or require credentials so the user can review licensing, rate-limit, and privacy implications before enabling them.
 6. **Submission scaffolding** — When the user has built a new biomedical MCP server, generate the metadata entry needed to submit it to the registry (name, description, tags, repo URL, install command).
+7. **BioContextAI Knowledgebase MCP integration** — Treat a registry match as discovery only. Check the entry’s repository against `biocontext-ai/knowledgebase-mcp`, then compare the server name and version returned by `initialize` with the expected release. Inspect `tools/list` for advertised tools, input schemas, and any output schemas. If a read-only lookup is available, use `tools/call` with schema-valid arguments to request a public record (e.g., the human TP53 gene). Report successful execution only after confirming an error-free, relevant response that matches any declared output schema. Retain the returned source database names and record identifiers with the result.
 
 ## Inputs / Outputs
 
@@ -66,3 +67,4 @@ This skill helps an agent browse, vet, and wire up biomedical Model Context Prot
 - Model Context Protocol specification — https://modelcontextprotocol.io
 - MCP reference servers — https://github.com/modelcontextprotocol/servers
 - Anthropic MCP announcement — https://www.anthropic.com/news/model-context-protocol
+- BioContextAI Knowledgebase MCP server — https://github.com/biocontext-ai/knowledgebase-mcp

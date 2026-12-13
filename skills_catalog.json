@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:08:32.510960+00:00",
+  "generated_at": "2026-12-13T02:11:32.969325+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 795,
+  "total_skills": 799,
   "total_errors": 21,
   "skills": [
     {
@@ -800,7 +800,7 @@
       ],
       "file_path": "Skills/Agentic_AI/AgentoptCostQualityOptimization_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AgentoptCostQualityOptimization_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:05:35.090965+00:00",
+      "last_modified": "2026-12-12T02:08:34.805585+00:00",
       "body_length": 8017,
       "capabilities": [
         "Overview",
@@ -892,7 +892,7 @@
       ],
       "file_path": "Skills/Agentic_AI/AssayAgentHarnessEditEvaluation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AssayAgentHarnessEditEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:06:34.019203+00:00",
+      "last_modified": "2026-12-12T02:08:34.805585+00:00",
       "body_length": 8666,
       "capabilities": [
         "Overview",
@@ -1843,6 +1843,29 @@
       ]
     },
     {
+      "name": "librechat-self-hosted-agent-operations",
+      "description": "Deploy, upgrade, and verify self-hosted LibreChat for multiple users, covering provider routing, agent and MCP permissions, private memory, persistent storage, and scheduled chats.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/LibrechatSelfHostedAgentOperations_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/LibrechatSelfHostedAgentOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:08:26.354833+00:00",
+      "body_length": 5967,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "llamaindex-workflows-2026",
       "description": "Build event-driven LlamaIndex workflows for document and data agents with serving, human-in-the-loop checkpoints, and workflow observability. Use when retrieval-heavy or document-centric systems need explicit workflow control.",
       "tool_type": "",
@@ -2197,6 +2220,29 @@
       ]
     },
     {
+      "name": "osaurus-macos-local-agent-operations",
+      "description": "Configure and verify Osaurus agents on macOS with compatible local models, explicit cloud routing, scoped persistent memory, limited tool permissions, and resource limits for autonomous tasks.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/OsaurusMacosLocalAgentOperations_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/OsaurusMacosLocalAgentOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:11:28.755554+00:00",
+      "body_length": 5947,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "memory-management",
       "description": "Two-tier memory system that makes Claude a true workplace collaborator. Decodes shorthand, acronyms, nicknames, and internal language so Claude understands requests like a colleague would. CLAUDE.md for working memory, memory/ directory for the full knowledge base.",
       "tool_type": "",
@@ -2486,8 +2532,8 @@
       ],
       "file_path": "Skills/Agentic_AI/StatefulAgentRuntimeProtection_Agent/SKILL.md",
       "relative_path": "Agentic_AI/StatefulAgentRuntimeProtection_Agent/SKILL.md",
-      "last_modified": "2026-12-05T15:30:49.057919+00:00",
-      "body_length": 9371,
+      "last_modified": "2026-12-13T02:04:34.174258+00:00",
+      "body_length": 10578,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -2877,8 +2923,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalCostEffectivenessModeling_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalCostEffectivenessModeling_Agent/SKILL.md",
-      "last_modified": "2026-09-03T00:41:21.795082+00:00",
-      "body_length": 12377,
+      "last_modified": "2026-12-13T02:04:08.199829+00:00",
+      "body_length": 13534,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -13463,7 +13509,7 @@
       ],
       "file_path": "Skills/LLM_Research/AnytimeValidPairedLlmEvaluation_Agent/SKILL.md",
       "relative_path": "LLM_Research/AnytimeValidPairedLlmEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:04:42.568721+00:00",
+      "last_modified": "2026-12-12T02:08:34.806585+00:00",
       "body_length": 7575,
       "capabilities": [
         "Overview",
@@ -13748,8 +13794,8 @@
       ],
       "file_path": "Skills/MCP_Servers/BiocontextAiMcpRegistry_Agent/SKILL.md",
       "relative_path": "MCP_Servers/BiocontextAiMcpRegistry_Agent/SKILL.md",
-      "last_modified": "2026-05-02T22:52:37.006786+00:00",
-      "body_length": 3934,
+      "last_modified": "2026-12-13T02:09:57.495957+00:00",
+      "body_length": 4711,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -19513,6 +19559,29 @@
       ]
     },
     {
+      "name": "cross-agent-skill-configuration-sync",
+      "description": "Synchronize shared skills, agents, rules, and hooks across coding assistants from one canonical source, preview changes, flag drift and unsupported fields, and verify repeat runs produce no changes.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/CrossAgentSkillConfigurationSync_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/CrossAgentSkillConfigurationSync_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:08:54.112790+00:00",
+      "body_length": 5012,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "grimoire-oci-agent-config-packaging",
       "description": "Package and distribute AI-agent configuration with Grimoire OCI artifacts, digest-pinned installs, reviewed updates, rollback, and runtime compatibility checks.",
       "tool_type": "",
@@ -19573,8 +19642,8 @@
       ],
       "file_path": "Skills/Skills_Automation/OpenDesignAgenticPrototyping_Agent/SKILL.md",
       "relative_path": "Skills_Automation/OpenDesignAgenticPrototyping_Agent/SKILL.md",
-      "last_modified": "2026-05-05T18:23:58.032994+00:00",
-      "body_length": 3488,
+      "last_modified": "2026-12-13T02:07:49.408410+00:00",
+      "body_length": 4073,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -19688,7 +19757,7 @@
       ],
       "file_path": "Skills/Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
       "relative_path": "Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:07:20.947367+00:00",
+      "last_modified": "2026-12-12T02:08:34.806585+00:00",
       "body_length": 7241,
       "capabilities": [
         "Overview",
@@ -22625,6 +22694,29 @@
         "Step 3: Visualization",
         "QC Checkpoints",
         "Related Skills"
+      ]
+    },
+    {
+      "name": "genoffice-local-document-automation",
+      "description": "Use the GenOffice CLI to create or edit local DOCX, XLSX, and PPTX files, preserve originals, check formulas and rendered layouts, and test compatibility after reopening and saving.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Writing_and_Productivity/GenofficeLocalDocumentAutomation_Agent/SKILL.md",
+      "relative_path": "Writing_and_Productivity/GenofficeLocalDocumentAutomation_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:09:35.135727+00:00",
+      "body_length": 5078,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {

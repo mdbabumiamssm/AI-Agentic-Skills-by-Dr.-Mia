@@ -47,6 +47,7 @@ This skill guides safe evaluation and workflow integration of Open Design, a loc
 4. **Sandboxed preview discipline**: Prefer preview flows that isolate generated code and make artifacts inspectable before reuse in a production repository.
 5. **Export planning**: Clarify target output format, acceptance criteria, and handoff artifacts for HTML, PDF, PPTX, MP4, or other supported outputs.
 6. **Integration safety review**: Check licensing, dependency footprint, generated-code boundaries, secret handling, and repository cleanliness before adoption.
+7. **Frontend design review**: Before implementation, document the intended art direction and which elements of reference images to follow or avoid. Compare rendered pages against that brief in a browser at representative mobile and desktop viewport sizes. Check typography, spacing, visual hierarchy, visual consistency, and accessibility, including contrast and keyboard focus. Before accepting the prototype, save browser screenshots labeled by page and viewport and record each issue with its location and recommended fix.
 
 ## Inputs / Outputs
 
@@ -67,3 +68,4 @@ This skill guides safe evaluation and workflow integration of Open Design, a loc
 ## References
 
 - Source finding: https://github.com/nexu-io/open-design
+- Source finding: https://github.com/Leonxlnx/taste-skill

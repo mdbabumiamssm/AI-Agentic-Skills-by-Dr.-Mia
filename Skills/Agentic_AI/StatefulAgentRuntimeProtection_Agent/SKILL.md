@@ -53,6 +53,12 @@ Use this skill to design, inspect, or prototype a pre-execution monitor for long
 
 6. **Evaluate preservation and utility.** Compare policies on matched traces, test constraint retention after compression, and measure intervention costs alongside detection. The paper notes summary errors, interference from added questions, and state-update overhead; its fast Guard timing is not total workflow latency. See [limitations](https://arxiv.org/html/2612.06137v1).
 
+7. **Govern context access in a clinical laboratory.** Use PMID 43164393 as a governance perspective. The following case proposes controls whose effectiveness requires empirical evaluation.
+
+   When drafting a result summary for laboratory review, retrieve only fields permitted by the requester's role and needed for that purpose. Bind retrieval, cached data, and working state to one verified patient and order. Reject mismatches. Preserve the source system, record identifier, version, and retrieval time for each result.
+
+   Before each handoff, verify that the sending agent may disclose the data and the receiving agent may access it for the same patient, order, and purpose. Log each access or transfer attempt with the time, actors, role, purpose, patient and order identifiers, requested records, decision, and reason. If required context is missing or cannot be verified, withhold the summary, record the gap, and refer it to authorized laboratory staff without guessing or widening access.
+
 ### Execution workflow
 
 The following operational procedure is a recommended adaptation, not an official implementation recipe.
@@ -103,3 +109,4 @@ Keep raw sensitive payloads in the authorized execution boundary; use protected 
 
 - [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents — arXiv:2612.06137v1](http://arxiv.org/abs/2612.06137v1), 2026. Source finding and reported evaluation context.
 - [Versioned full text](https://arxiv.org/html/2612.06137v1), especially sections 2–3 for contracts and method, section 4 for evaluation, and section 5 for limitations. No unverified repository or checkpoint is implied by this reference.
+- [Governed context access as a necessary condition: the clinical laboratory in the era of large language models and agentic AI.](https://pubmed.ncbi.nlm.nih.gov/43164393/) Clin Chem Lab Med, 2026 Dec 10.
