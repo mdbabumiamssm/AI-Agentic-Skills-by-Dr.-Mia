@@ -224,7 +224,7 @@ This repository includes open-source components and reference material under the
 
 <!-- BEGIN: PIPELINE_INDEX -->
 
-_Auto-generated index. 799 skills across 49 categories. Last refresh: 2026-12-13T02:11:32.969325+00:00._
+_Auto-generated index. 799 skills across 49 categories. Last refresh: 2026-12-15T02:13:44.214565+00:00._
 
 ### 3D_Genomics (8)
 
