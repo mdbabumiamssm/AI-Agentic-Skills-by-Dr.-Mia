@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T02:13:44.214565+00:00",
+  "generated_at": "2026-12-17T02:14:51.443978+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 799,
+  "total_skills": 805,
   "total_errors": 21,
   "skills": [
     {
@@ -676,6 +676,35 @@
       ]
     },
     {
+      "name": "agent-memory-integrity-audit",
+      "description": "Audit persistent agent memory against host transcript occurrences after retries, replays, merges, or restarts to detect loss, duplicate writes, ordering errors, and retention or privacy violations.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentMemoryIntegrityAudit_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentMemoryIntegrityAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:09:53.931551+00:00",
+      "body_length": 10625,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Establish the occurrence contract",
+        "Run synthetic recovery cases",
+        "Reconcile each checkpoint",
+        "Verify retention and privacy",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "agent-missing-evidence-safety-evaluation",
       "description": "Evaluate tool-using agents when truthful responses omit permission-critical facts, measuring prohibited actions, evidence recovery, and unnecessary abstention on paired tasks.",
       "tool_type": "",
@@ -736,6 +765,29 @@
       "relative_path": "Agentic_AI/AgentScanSecurityAuditing_Agent/SKILL.md",
       "last_modified": "2026-11-19T14:03:18.953095+00:00",
       "body_length": 10821,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "agent-task-adherence-monitoring",
+      "description": "Evaluate how well independent monitors detect off-task actions in recorded agent traces and compare missed deviations, false alarms, detection latency, and task quality across configurations.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentTaskAdherenceMonitoring_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentTaskAdherenceMonitoring_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:08:56.972992+00:00",
+      "body_length": 7033,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -948,6 +1000,31 @@
         "When to Use This Skill",
         "Core Capabilities",
         "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "biomedical-agent-memory-validation",
+      "description": "Record biomedical analysis decisions in external memory, revise them as delayed evidence arrives, and test whether a fixed agent improves on held-out projects with memory enabled.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:10:32.135112+00:00",
+      "body_length": 6327,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
         "References"
       ]
     },
@@ -3427,6 +3504,29 @@
         "Core Capabilities",
         "Workflow",
         "Example Usage"
+      ]
+    },
+    {
+      "name": "evidence-based-guideline-drafting",
+      "description": "Draft or update clinical practice guidelines from PICO questions, linking recommendations to screened studies, outcome certainty, minimally important differences and expert review records.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
+      "relative_path": "Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:04:10.030171+00:00",
+      "body_length": 6456,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -13589,6 +13689,29 @@
       ]
     },
     {
+      "name": "llm-judge-calibration-and-assurance",
+      "description": "Audit LLM judges against human labels, correct binary rates for judge errors, and report uncertainty, subgroup results, and the limits of selective human review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
+      "relative_path": "LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:06:47.191501+00:00",
+      "body_length": 12815,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "llm-routeability-audit",
       "description": "Audit existing benchmark-by-model scores for routing headroom, tied best outcomes, and gains over the single best model before interpreting LLM router comparisons.",
       "tool_type": "",
@@ -13919,6 +14042,29 @@
         "When to Use This Skill",
         "Core Capabilities",
         "Workflow",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "pubmed-europe-pmc-mcp",
+      "description": "Configure the PubMed MCP server to search PubMed and Europe PMC, verify article identifiers, retrieve permitted full text, trace citations and MeSH terms, and export deduplicated records with provenance.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/PubmedEuropePmcMcp_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/PubmedEuropePmcMcp_Agent/SKILL.md",
+      "last_modified": "2026-12-17T02:14:48.064074+00:00",
+      "body_length": 11214,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
         "Inputs / Outputs",
         "References"
       ]
