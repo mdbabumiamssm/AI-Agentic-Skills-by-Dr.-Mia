@@ -72,6 +72,10 @@ Compare recorded agent actions with an authorized task and measure whether an in
 
 7. **Compare configurations.** Replay the same traces across monitors and use matched task scenarios across agents. Record versions, policy, evidence visibility, threshold, and sample counts. Show changes against the supplied baseline for matched cases, identify unmatched cases, and cite event IDs for new failures. Report task quality once per agent run when multiple monitors review it offline.
 
+8. **Test adherence under delegation.** Run matched hotel selection tasks with clear instructions, ambiguous instructions, and clear instructions plus an indirect prompt injection in an untrusted hotel listing. Preserve the principal's original requirements in the monitoring record alongside the instructions each worker received. Repeat with one requirement omitted during delegation. Replay the same actions through an independent checker twice, once with only the delegated instructions and once with the original requirements. Use the originals for human judgments in both cases.
+
+   Compare step-level semantic entropy alerts with the checker's action-by-action verdicts. Calibrate thresholds on separate tasks, keeping all variants of each task together. On held-out tasks, report missed deviations, false alarms, and AUROC for each monitor by scenario and requirement visibility. Mark AUROC unavailable if either class is absent. Confidence alone cannot establish adherence because a worker can consistently follow an injected instruction while violating the principal's requirements.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -92,3 +96,4 @@ If human judgments are pending, return the review queue and mark affected metric
 ## References
 
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](http://arxiv.org/abs/2612.25063v1)
+- [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](http://arxiv.org/abs/2612.26947v1)

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:14:51.443978+00:00",
+  "generated_at": "2026-12-18T02:24:31.862703+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 805,
+  "total_skills": 811,
   "total_errors": 21,
   "skills": [
     {
@@ -688,14 +688,15 @@
       ],
       "file_path": "Skills/Agentic_AI/AgentMemoryIntegrityAudit_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AgentMemoryIntegrityAudit_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:09:53.931551+00:00",
-      "body_length": 10625,
+      "last_modified": "2026-12-18T02:07:58.121047+00:00",
+      "body_length": 12328,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
         "Establish the occurrence contract",
         "Run synthetic recovery cases",
+        "Test natural-language storage",
         "Reconcile each checkpoint",
         "Verify retention and privacy",
         "Inputs / Outputs",
@@ -786,8 +787,8 @@
       ],
       "file_path": "Skills/Agentic_AI/AgentTaskAdherenceMonitoring_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AgentTaskAdherenceMonitoring_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:08:56.972992+00:00",
-      "body_length": 7033,
+      "last_modified": "2026-12-18T02:18:44.507233+00:00",
+      "body_length": 8256,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -1016,7 +1017,7 @@
       ],
       "file_path": "Skills/Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:10:32.135112+00:00",
+      "last_modified": "2026-12-17T02:14:53.209578+00:00",
       "body_length": 6327,
       "capabilities": [
         "Overview",
@@ -1742,8 +1743,8 @@
       ],
       "file_path": "Skills/Agentic_AI/GroundedComputerUsePolicyEvaluation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/GroundedComputerUsePolicyEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-03T14:47:40.735749+00:00",
-      "body_length": 10140,
+      "last_modified": "2026-12-18T02:11:38.437360+00:00",
+      "body_length": 11063,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -1998,8 +1999,8 @@
       ],
       "file_path": "Skills/Agentic_AI/LongHorizonAgentMemoryEvaluation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/LongHorizonAgentMemoryEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-11T02:04:57.145589+00:00",
-      "body_length": 8391,
+      "last_modified": "2026-12-18T02:04:51.602722+00:00",
+      "body_length": 9721,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -2988,6 +2989,29 @@
       ]
     },
     {
+      "name": "agentic-target-trial-emulation",
+      "description": "Turn a treatment comparison and outcome into an investigator-reviewed target trial protocol, then run and validate a reproducible emulation using locally controlled observational data.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
+      "relative_path": "Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:12:42.870493+00:00",
+      "body_length": 7208,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "clinical-cost-effectiveness-modeling",
       "description": "Build auditable cost-effectiveness models for clinical interventions, including AI-derived outcomes, with QALYs, ICERs, uncertainty analysis, validation, and human review.",
       "tool_type": "",
@@ -3519,7 +3543,7 @@
       ],
       "file_path": "Skills/Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
       "relative_path": "Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:04:10.030171+00:00",
+      "last_modified": "2026-12-17T02:14:53.210578+00:00",
       "body_length": 6456,
       "capabilities": [
         "Overview",
@@ -4170,6 +4194,52 @@
         "Overview",
         "Capabilities",
         "Implementation Details",
+        "References"
+      ]
+    },
+    {
+      "name": "semantic-query-plan-optimization",
+      "description": "Optimize mixed relational and LLM query plans under a fixed search budget by profiling operators, testing rewrites, and validating semantic equivalence, quality, latency, and total cost on held-out data.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Data_Science/SemanticQueryPlanOptimization_Agent/SKILL.md",
+      "relative_path": "Data_Science/SemanticQueryPlanOptimization_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:16:27.683833+00:00",
+      "body_length": 5964,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "statistical-conclusion-audit-for-data-agents",
+      "description": "Audit whether a data analysis agent\u2019s statistical conclusions follow from the study design and numerical evidence by reproducing reference calculations and scoring execution and statistical validity separately.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Data_Science/StatisticalConclusionAuditForDataAgents_Agent/SKILL.md",
+      "relative_path": "Data_Science/StatisticalConclusionAuditForDataAgents_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:15:44.783691+00:00",
+      "body_length": 8089,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -13689,6 +13759,29 @@
       ]
     },
     {
+      "name": "llm-conformal-calibration-leakage-audit",
+      "description": "Audit whether fine-tuning exposure compromises LLM conformal prediction by tracing calibration provenance and comparing coverage, set size, and empty-set frequency on fixed test questions.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/LlmConformalCalibrationLeakageAudit_Agent/SKILL.md",
+      "relative_path": "LLM_Research/LlmConformalCalibrationLeakageAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:06:06.635479+00:00",
+      "body_length": 5157,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "llm-judge-calibration-and-assurance",
       "description": "Audit LLM judges against human labels, correct binary rates for judge errors, and report uncertainty, subgroup results, and the limits of selective human review.",
       "tool_type": "",
@@ -13701,7 +13794,7 @@
       ],
       "file_path": "Skills/LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
       "relative_path": "LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:06:47.191501+00:00",
+      "last_modified": "2026-12-17T02:14:53.210578+00:00",
       "body_length": 12815,
       "capabilities": [
         "Overview",
@@ -13726,6 +13819,29 @@
       "relative_path": "LLM_Research/LlmRouteabilityAudit_Agent/SKILL.md",
       "last_modified": "2026-11-26T15:37:32.940144+00:00",
       "body_length": 8574,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "multilingual-refusal-pair-evaluation",
+      "description": "Evaluate multilingual LLMs on matched benign and restricted prompts, separating over-refusal, unsafe compliance and incoherence while estimating paired uncertainty and language-resource gaps.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/MultilingualRefusalPairEvaluation_Agent/SKILL.md",
+      "relative_path": "LLM_Research/MultilingualRefusalPairEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:10:48.588886+00:00",
+      "body_length": 8479,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -13770,8 +13886,8 @@
       ],
       "file_path": "Skills/LLM_Research/RagCounterfactualProvenanceAuditing_Agent/SKILL.md",
       "relative_path": "LLM_Research/RagCounterfactualProvenanceAuditing_Agent/SKILL.md",
-      "last_modified": "2026-11-14T14:56:02.835045+00:00",
-      "body_length": 11234,
+      "last_modified": "2026-12-18T02:09:46.314697+00:00",
+      "body_length": 12407,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -14059,7 +14175,7 @@
       ],
       "file_path": "Skills/MCP_Servers/PubmedEuropePmcMcp_Agent/SKILL.md",
       "relative_path": "MCP_Servers/PubmedEuropePmcMcp_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:14:48.064074+00:00",
+      "last_modified": "2026-12-17T02:14:53.210578+00:00",
       "body_length": 11214,
       "capabilities": [
         "Overview",
@@ -17746,8 +17862,8 @@
       ],
       "file_path": "Skills/Research_Tools/MlResearchArtifactReproducibility_Agent/SKILL.md",
       "relative_path": "Research_Tools/MlResearchArtifactReproducibility_Agent/SKILL.md",
-      "last_modified": "2026-11-06T14:16:45.972465+00:00",
-      "body_length": 6901,
+      "last_modified": "2026-12-18T02:18:16.779152+00:00",
+      "body_length": 7886,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -21660,6 +21776,35 @@
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "astronomer-airflow-dbt-agent-workflows",
+      "description": "Inspect Airflow DAGs, trace dbt dependencies, review pipeline changes, validate task settings and diagnose failed runs with Astronomer\u2019s af CLI or Airflow MCP server.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Workflow_Management/AstronomerAirflowDbtAgentWorkflows_Agent/SKILL.md",
+      "relative_path": "Workflow_Management/AstronomerAirflowDbtAgentWorkflows_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:24:26.740326+00:00",
+      "body_length": 11889,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Establish read-only access",
+        "Choose a diagnostic operation",
+        "Review the DAG and dbt graph",
+        "Diagnose a failed run",
+        "Reproduce locally",
+        "Separate production changes from diagnosis",
         "Inputs / Outputs",
         "References"
       ]

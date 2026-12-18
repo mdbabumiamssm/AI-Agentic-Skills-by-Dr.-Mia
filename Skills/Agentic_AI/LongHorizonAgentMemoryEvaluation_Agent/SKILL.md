@@ -61,6 +61,12 @@ Evaluate whether an agent retains actionable state before it knows which future 
 
 7. **Deliver a bounded and reproducible evaluation.** Allocate approximately three minutes to artifact verification, four to configuration and leakage checks, six to a small complete-pair smoke test, and two to reporting. Choose the smoke-test size using available runtime and model cost; do not promise a full long-horizon matrix in this window. Verify that the scorer accepts an all-correct pair and rejects a pair with one wrong state or action. If dependencies or execution exceed the window, report the blocker and exact next step. For a full run, freeze the pair set in advance, report splits separately, and include family and horizon slices without treating small slices as definitive rankings.
 
+8. **Evaluate MOSAIC-style late-bound manipulation.** Replay the same observation history and restore the same starting state for each trial. Release a different instruction after memory commitment, choosing instructions that require different past events and cannot be solved from the current observation alone. Keep the relevant-event annotations for each instruction hidden from the agent.
+
+   Compare full history, history compressed before instruction release, and selective recall of detailed chunks after release. For each route across increasing history lengths, report task success rate, end-to-end inference latency, peak GPU memory, and stored history bytes. Where event IDs are traceable, report retrieval precision and recall by comparing the events delivered to the executor with the full set of relevant events annotated for that instruction. Keep these results separate from CATCH PCS.
+
+   Rerun failures with the annotated events in place of the retrieved evidence, holding the starting state, instruction, and executor fixed. Recovery after a missed event implicates retrieval. Failure despite complete evidence points to difficulty using it during execution. Report these interventions separately.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -85,3 +91,4 @@ A valid smoke-test result requires complete paired predictions, a verified scori
 - [CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents, arXiv:2612.15367v1](http://arxiv.org/abs/2612.15367v1) — source finding and evaluation motivation.
 - [CATCH full text, version 1](https://arxiv.org/html/2612.15367v1) — access contracts, PCS definition, failure-localization limits, and reproducibility details.
 - [CATCH-Bench repository](https://github.com/Deeeeex/CATCH-Bench) — linked implementation, adapter documentation, example workflow, reference scorer, and dataset pointers; verify the selected revision before use.
+- [MOSAIC: Benchmarking Late-Bound Robotic Manipulation, arXiv:2612.27226v1](http://arxiv.org/abs/2612.27226v1)

@@ -54,6 +54,8 @@ Turn scattered experiment instructions into a traceable reproduction plan, teste
 
 7. **Test the handoff.** Provide the four artifact components with explicit coverage and limitations. Attempt a fresh-shell rerun using only the handoff; record whether full execution, a small real experiment, or merely a smoke test was completed. Independent review and fresh-session reproduction strengthen the assessment; if unavailable, label the result self-reviewed and independent validation pending. Historical outputs remain evidence, never substitutes for new execution.
 
+8. **Audit low-precision LLM inference across GPUs.** Record each GPU architecture, model revision, quantization format, kernels, serving stack versions, and documented matrix multiply-accumulate (MMA) accumulation behavior. Mark undocumented behavior as unknown. Repeat runs on each GPU with identical checkpoints, tokenized prompts, quantization, and inference settings. Compare raw token-level log probabilities bit for bit at identical prefixes and check aggregate metrics separately. Measure run-to-run variation on each GPU before identifying deterministic differences across architectures. Attribute a gap to MMA only if controlled comparisons isolate it. Report bitwise mismatches explicitly. If only rounded or aggregate outputs are available, explain why bitwise reproducibility remains unverified.
+
 ## Inputs / Outputs
 
 **Inputs:** Paper/version and selected claims; official repository revision; configuration and supplementary materials; data/checkpoint locations; existing logs; resource limits; authorized output location; and any predefined comparison rule. Missing inputs become explicit blockers rather than inferred downloads or invented values.
@@ -77,3 +79,4 @@ Use execution statuses `not_run`, `blocked`, `smoke_only`, `partial`, or `comple
 - [ReproBridge: Building Reproducibility into ML Research Artifacts, arXiv:2611.08452v1](http://arxiv.org/abs/2611.08452v1) — supplied source finding.
 - [Full method and appendices](https://arxiv.org/html/2611.08452v1) — Section 3 and Appendix B describe artifact construction; Section 4.1 and Appendix C describe execution auditing.
 - [ReproBridge project page](https://wyyyb.github.io/reprobridge_website/) — release availability checked on 2026-11-06; code and benchmark links were listed as forthcoming.
+- [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps, arXiv:2612.26952v1](http://arxiv.org/abs/2612.26952v1)

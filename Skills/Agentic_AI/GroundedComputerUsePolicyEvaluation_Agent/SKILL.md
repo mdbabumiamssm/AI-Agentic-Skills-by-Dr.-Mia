@@ -56,6 +56,8 @@ Evaluate whether a computer-use agent selects actions supported by the current s
 
 8. **Gate training prescriptions on verification.** Before suggesting executable training steps, verify the objective equations, pair orientation, reference-policy handling, token masking, data schema, optimizer configuration, checkpoints, dependencies, and hardware requirements against actual artifacts. The paper describes preference-based learning; do not substitute a generic online-RL recipe. If anything required is unavailable, identify the gap and provide an evaluation-only plan. Treat reported improvements as study-specific evidence, not expected gains for a new application.
 
+9. **Evaluate MolmoWeb2 as an open visual web agent.** Verify access to a supervised fine-tuning (SFT) checkpoint and its same-size reinforcement learning (RL) successor, the evaluation harness, and task data. Record their versions and flag missing artifacts before running comparisons. Use only authorized tasks in a resettable browser environment. Restore the same browser and site state before each run and match task sets, step budgets, decoding settings, and scoring. Measure task completion, grounding errors, repetition loops without progress, and successful recovery after mistakes, including backtracking. Score correct refusals of harmful requests separately from false refusals of benign requests. Report per-step and end-to-end latency, GPU model and count, and peak memory use.
+
 ### Bounded workflow
 
 - **Minutes 0–3:** Establish the target policy, available traces, task evaluator, and artifact status. Select a small, explicitly described sample; record selection bias.
@@ -90,3 +92,4 @@ Evaluate whether a computer-use agent selects actions supported by the current s
 - [Grounded Policy Learning for Computer Use Agents, arXiv:2612.04357v1](http://arxiv.org/abs/2612.04357v1) — source finding; Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, and Jinwoo Shin.
 - [Versioned full text](https://arxiv.org/html/2612.04357v1) — Sections 3–4 and Appendices A and C for learning and evaluation details.
 - [Official GPL repository](https://github.com/yanghyeonseo/GPL) — linked by the paper; verify current data access, CUASense implementation, and documented execution protocol before use.
+- [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning, arXiv:2612.27067v1](http://arxiv.org/abs/2612.27067v1)

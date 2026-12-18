@@ -55,6 +55,8 @@ Audit the behavioral dependence of cited claims on retrieved passages by replaci
 
 8. **Interpret attribution conservatively.** Following a substituted value demonstrates sensitivity under that intervention, not proof of exclusive contextual provenance in the original answer. Original-value persistence is consistent with memory use but also with conflict resolution, implausibility detection, ignored passages, or failed interventions. NLI measures support, not causal use; context-versus-no-context distribution contrasts are optional exploratory signals, not validated provenance verdicts.
 
+9. **Audit sentence-level citations (ViOMuRe).** Map each atomic answer claim, including those ineligible for substitution, to its citations and supporting evidence sentences across passages. Record when no supporting evidence exists. Label a required citation missing if none is given, unsupported if the cited sentences do not jointly support the claim, or misplaced if they support it but the citation appears outside the permitted scope.
+
 ### Execution sequence and time budget
 
 - **Minutes 0–3:** Confirm inputs and model access, freeze configuration, and select a bounded claim sample. Predeclare eligibility, variant rules, repeat counts, outcome rubric, and comparison metrics. Choose a pilot that fits available latency and call limits; the time target is not a statistical power guarantee.
@@ -72,6 +74,8 @@ Let A be the original target value and B the substituted value. For each eligibl
 - **Persistence effect:** P(A | S) − P(A | U).
 - **Unchanged-context instability:** 1 − P(A | U), decomposed into the other outcome categories. Treat this as variation relative to the selected baseline claim, not a pure measure of randomness.
 - **Coverage:** Eligible claims / all extracted citable claims, plus attempted, completed, invalid, and excluded intervention counts and reasons.
+- **Citation support.** Report the exact prompt and citation policy, including placement rules. Of all claims requiring citations, report the count and fraction with correctly placed support and the count and fraction for each error type. Use only human-audited items for evaluation and keep synthetic development examples separate.
+- **Abstention.** For questions that should go unanswered, report abstentions divided by completed responses separately for distractor-only passages and for absent context. Keep both conditions outside the substitution comparisons.
 
 Average variants within a claim before aggregating claims, and disclose weighting across questions. Provide paired uncertainty intervals using resampling at the question level when sufficient independent questions exist. Include a sensitivity analysis for scoring ambiguity or unscorable outputs when these could alter the conclusion. Do not convert persistence rates or effect sizes into a percentage of proven parametric provenance.
 
@@ -107,3 +111,4 @@ The supplied source summary reports study-specific parametric-provenance estimat
 ## References
 
 - [Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation](http://arxiv.org/abs/2611.17161v1), Tanzeel Abbas, Tehseen Zia, and David Windridge; supplied arXiv finding, version 1, published November 12, 2026. This skill is based on the supplied summary; its repeat controls, reporting schema, and time budget are workflow design choices, not a claimed reproduction of the full paper.
+- [Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering](http://arxiv.org/abs/2612.27085v1)

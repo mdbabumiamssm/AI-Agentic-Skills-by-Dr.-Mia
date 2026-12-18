@@ -44,6 +44,7 @@ Reconcile each message occurrence accepted by the host with the records that sur
 3. **Reconcile records.** Match occurrences one to one, account for every extra row, and test the order promised by the host.
 4. **Check retention and privacy.** Verify which data may persist, where it may appear, and who can access it.
 5. **Report discrepancies.** Return structured evidence, coverage gaps, and a reproducible verdict for each checkpoint.
+6. **Audit natural-language storage.** Use an implementation-independent audit inspired by the Natural Language Storage Benchmark (NLSB) to check requested changes and preservation of unrelated records.
 
 ### Establish the occurrence contract
 
@@ -70,6 +71,15 @@ Use an isolated, authorized test namespace. Keep production inspections read-onl
 | Isolation | Send distinct synthetic markers under two test tenants using the same local message ID. Probe each tenant through its own authorized reader. | Each reader sees only its own permitted marker. |
 
 If an injection point or test clock is unavailable, identify the untested case. A simulated ledger comparison tests the auditor only. Claim recovery coverage only for cases exercised through the system under test.
+
+### Test natural-language storage
+
+In the isolated test namespace, run a synthetic sequence within one conversation, then repeat it across fresh conversations under the same identity. Use natural-language requests to create a record, read it, update one field, read it again, delete it, and try to read it once more. Keep a similar but unrelated record as a control.
+
+- At each checkpoint, record the request intent, conversation alias, and expected and observed before-and-after states using opaque aliases. Probe both records through the interface. Verify that reads leave state unchanged and that unrelated records and untouched fields remain intact.
+- Try an ambiguous update or deletion that could target either record. Check that the system asks for clarification and changes neither record until the target is clear.
+- Score persistence and deletion separately. In a fresh conversation without restating values, verify that the latest value persists after creation and update. After deletion, verify absence both immediately and in a fresh conversation. Assess erasure separately under the retention policy.
+- Report retrieval accuracy (correct read results / evaluated reads) and unintended modification rate (requests causing any unrequested change / requests with verified state transitions) for each conversation setting. List unverified cases as gaps and use `null` for empty denominators.
 
 ### Reconcile each checkpoint
 
@@ -151,3 +161,4 @@ Use `FAIL` for any confirmed violation, `INCONCLUSIVE` for unresolved identity, 
 ## References
 
 - [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](http://arxiv.org/abs/2612.25039v1)
+- [Exploring Natural Language Interfaces for Storage Systems](http://arxiv.org/abs/2612.27088v1)
