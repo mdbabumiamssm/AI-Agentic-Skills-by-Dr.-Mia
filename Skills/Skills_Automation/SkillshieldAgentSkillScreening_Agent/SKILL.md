@@ -60,6 +60,8 @@ Use SkillShield to screen candidate skill trees before installation or refresh, 
 
 6. **Apply a review gate and retain provenance.** Define the project's blocking criteria separately from scanner defaults. The upstream README describes exit code 1 for HIGH or CRITICAL results; verify the pinned version's full status behavior, including errors, before wiring CI. Block automatic installation on execution errors, incomplete coverage, unknown exit codes, or unresolved findings that meet the project's blocking criteria. Lower-severity findings still require disposition under that policy. Report one of `blocked`, `needs-review`, or `eligible-under-policy`, with the basis; eligibility does not itself authorize installation. If implementing CI is within scope, pin the scanner and any action to immutable versions, preserve reports even when the scan fails, and avoid privileged execution of untrusted pull-request code. Recheck candidate hashes immediately before installation and rescan when content changes.
 
+- **Screen a skill across clients with `ask` (candidate integration).** Verify the selected release’s syntax with `ask search --help` and `ask check --help`. In v1.15.0, use `ask search pdf --json` to discover candidates without an install prompt. Verify the source repository’s owner and inspect the skill’s declared tools and scripts for file, network, and shell access. Run `ask check ./candidate-skill` and SkillShield on the same frozen tree. Record the source URL, reviewed commit, and each scanner’s findings and coverage gaps. Automated scans can flag benign examples and miss code fetched at runtime. Before installing into Claude Code, Codex, or Cursor, require explicit human review and approval of that revision for every affected client, including those that share a skill directory.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -83,3 +85,4 @@ Aim to return a valid report within 15 minutes for a bounded candidate tree. If 
 ## References
 
 - [SkillShield source repository and README](https://github.com/skillshield-hq/skillshield) — scanner purpose, documented CLI examples, and upstream integration guidance. Verify details against the chosen immutable revision before use.
+- [ask source repository](https://github.com/yeasy/ask) — [v1.15.0 discovery and scanning commands](https://github.com/yeasy/ask/blob/v1.15.0/README.md).

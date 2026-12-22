@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T02:21:08.302652+00:00",
+  "generated_at": "2026-12-22T02:21:24.158026+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 811,
+  "total_skills": 814,
   "total_errors": 21,
   "skills": [
     {
@@ -390,8 +390,8 @@
       ],
       "file_path": "Skills/AI_Providers/Claude_Code_Operations_2026/SKILL.md",
       "relative_path": "AI_Providers/Claude_Code_Operations_2026/SKILL.md",
-      "last_modified": "2026-05-17T18:11:59.162240+00:00",
-      "body_length": 2322,
+      "last_modified": "2026-12-22T02:17:23.271435+00:00",
+      "body_length": 3453,
       "capabilities": [
         "Workflow",
         "Core Capabilities",
@@ -615,6 +615,34 @@
       "capabilities": [
         "Workflow",
         "Output Requirements"
+      ]
+    },
+    {
+      "name": "qwen-code-agent-operations",
+      "description": "Install and troubleshoot Qwen Code, verify model providers and repository permissions, connect MCP tools, use skills and subagents, and validate headless or SDK runs.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/AI_Providers/QwenCodeAgentOperations_Agent/SKILL.md",
+      "relative_path": "AI_Providers/QwenCodeAgentOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:21:20.345804+00:00",
+      "body_length": 14745,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "1. Verify the runtime",
+        "2. Review the repository before launch",
+        "3. Select and test a provider",
+        "4. Connect only the requested extensions",
+        "5. Automate and troubleshoot",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -3072,8 +3100,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-02T14:33:38.321141+00:00",
-      "body_length": 72806,
+      "last_modified": "2026-12-22T02:03:23.403042+00:00",
+      "body_length": 73775,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3704,8 +3732,8 @@
       ],
       "file_path": "Skills/Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
       "relative_path": "Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
-      "last_modified": "2026-02-15T16:08:58.204933+00:00",
-      "body_length": 6783,
+      "last_modified": "2026-12-22T02:05:32.619964+00:00",
+      "body_length": 8285,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -3723,7 +3751,8 @@
         "Special Considerations",
         "Explainability Methods",
         "Quality Control",
-        "Author"
+        "Author",
+        "References"
       ]
     },
     {
@@ -4916,6 +4945,29 @@
         "Inputs / Outputs",
         "Inputs",
         "Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "knowledge-graph-drug-repurposing-explanations",
+      "description": "Audit a proposed drug repurposing mechanism by tracing knowledge graph paths from drug to disease, checking each claim against its source, and separating predictions, mechanistic evidence, and clinical findings.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/KnowledgeGraphDrugRepurposingExplanations_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/KnowledgeGraphDrugRepurposingExplanations_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:04:58.521667+00:00",
+      "body_length": 5649,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -16087,8 +16139,8 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-05-02T22:52:37.006786+00:00",
-      "body_length": 2230,
+      "last_modified": "2026-12-22T02:08:21.408487+00:00",
+      "body_length": 3345,
       "capabilities": [
         "Overview",
         "Capabilities",
@@ -19833,8 +19885,8 @@
       ],
       "file_path": "Skills/Skills_Automation/CrossAgentSkillConfigurationSync_Agent/SKILL.md",
       "relative_path": "Skills_Automation/CrossAgentSkillConfigurationSync_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:11:34.568545+00:00",
-      "body_length": 5012,
+      "last_modified": "2026-12-22T02:18:02.831386+00:00",
+      "body_length": 6059,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20019,8 +20071,8 @@
       ],
       "file_path": "Skills/Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
       "relative_path": "Skills_Automation/SkillshieldAgentSkillScreening_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:08:34.806585+00:00",
-      "body_length": 7241,
+      "last_modified": "2026-12-22T02:13:33.286700+00:00",
+      "body_length": 8193,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20166,6 +20218,29 @@
         "Core Capabilities",
         "Workflow",
         "Example Usage"
+      ]
+    },
+    {
+      "name": "frontend-art-direction-and-visual-validation",
+      "description": "Use visual references to design responsive interfaces, then inspect browser screenshots and test interactions across viewports to find and fix hierarchy, layout, and accessibility defects.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Software_Engineering/FrontendArtDirectionAndVisualValidation_Agent/SKILL.md",
+      "relative_path": "Software_Engineering/FrontendArtDirectionAndVisualValidation_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:14:21.821199+00:00",
+      "body_length": 5222,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {

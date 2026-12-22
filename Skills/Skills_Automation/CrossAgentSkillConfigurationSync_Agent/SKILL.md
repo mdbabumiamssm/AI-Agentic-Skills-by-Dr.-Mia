@@ -60,6 +60,10 @@ Maintain shared definitions in one versioned source and generate the configurati
 
 6. **Check the result.** Parse the resulting configurations and compare managed fields with the intended mappings. Repeat the preview against actual destinations and report any residual differences. Update the managed baseline only for verified changes. Distinguish passed, failed, and skipped checks so a blocked client cannot appear fully synchronized.
 
+7. **Sync across machines.** Remap shared path roots to each host's local directories, then apply host-specific overrides locally. Treat credentials, private session history, and machine-specific state as separate data classes. Exclude all three from routine sync, previews, and recovery copies. Preview a redacted diff per host using its own baseline. Skip conflicting edits and unresolved paths. Before writing, save the previous managed values locally for restoration.
+
+   **Two-host check.** In isolated fixtures, map `$PROJECT` to `/work/app` on host A and `/srv/app` on host B. Sync the same skill update to both. Verify that resource paths resolve, the skill definitions match after normalizing the roots, and each host retains its original editor setting. Restore the saved values on both hosts and verify that the managed fields match their pre-sync values and both editor settings remain unchanged.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -77,3 +81,4 @@ Maintain shared definitions in one versioned source and generate the configurati
 ## References
 
 - [Chemaclass/agnostic-ai](https://github.com/Chemaclass/agnostic-ai) provides the shared-source model for distributing agents, skills, rules, and hooks across AI tools.
+- [funkadelic/claude-nomad](https://github.com/funkadelic/claude-nomad) describes path remapping and per-host overrides for Claude Code.

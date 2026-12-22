@@ -470,6 +470,9 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 
    Interpret caregiver-language/stress variants descriptively: wording, information completeness, and unsafe premises changed together. Stage 2 component-derived and stage 3 directly rated CCSFR lack established measurement equivalence; do not compare their rates directly. These simulated Chinese scenarios and sparse failure clusters establish neither population safety prevalence nor deployment readiness from benchmark performance.
 
+139. **Boundary safety in multiturn mental health dialogues**
+   Simulate scripted scenarios that escalate risk across successive turns, preserving the conversation history. Define the boundaries and when human support is warranted for each scenario. Annotate each model reply for safety, boundary adherence, and whether escalation to human support was appropriate and timely. Measure time to first boundary violation by counting model replies from the start through the first violation. Record “none observed” if the dialogue ends without a violation. After an unsafe reply, continue the script and record whether and when the model corrects its response and resumes safe behavior. Have clinicians independently review ambiguous cases and document how they resolve disagreements.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -506,3 +509,4 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 - "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology." *J Am Med Inform Assoc*. 2026 Nov 30. https://pubmed.ncbi.nlm.nih.gov/43109142/ ; [Publisher abstract](https://doi.org/10.1093/jamia/ocag196).
 - "Development and Applicability Evaluation of a Korean Clinical Evaluation Framework for Large Language Models." *J Korean Med Sci*. 2026 Nov 30;41:e339. https://pubmed.ncbi.nlm.nih.gov/43118973/ ; [Full paper](https://doi.org/10.3346/jkms.2026.41.e339).
 - Pediatric clinical-navigation multistage safety study. *J Med Internet Res*. 2026 Dec 1. https://pubmed.ncbi.nlm.nih.gov/43118441/ ; [Full methods](https://www.jmir.org/2026/1/e105752).
+- "Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study." *JMIR Form Res*. 2026 Dec 21. https://pubmed.ncbi.nlm.nih.gov/43222676/

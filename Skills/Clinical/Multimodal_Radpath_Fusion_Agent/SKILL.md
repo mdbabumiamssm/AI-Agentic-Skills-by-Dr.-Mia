@@ -47,6 +47,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 6. **Clinical Decision Support**: AI-assisted tumor board recommendations.
 
+7. **Conflict Assessment**. Use a BreastAID-inspired review to flag and track disagreements across imaging, pathology, and clinical records in multimodal oncology research.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |
@@ -79,6 +81,12 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 3. **Feature Extraction**: Extract modality-specific features.
 
 4. **Alignment**: Temporal and spatial alignment of data.
+
+   Before fusion, assess conflicts for each lesion and time point.
+
+   * Preserve each modality's original findings, source record ID, and date. Compare imaging, pathology, and clinical records for discrepancies in site, laterality, or diagnosis.
+   * Record missing evidence separately from disagreements. Mark each conflict **unresolved** in the report until supporting evidence justifies resolution.
+   * Require expert adjudication for discrepancies that could change the diagnosis or treatment recommendation. Withhold the affected conclusion pending review. For each **resolved** conflict, document the evidence, rationale, and adjudicator when applicable.
 
 5. **Fusion**: Multi-modal deep learning integration.
 
@@ -205,9 +213,15 @@ python3 Skills/Clinical/Multimodal_Radpath_Fusion_Agent/multimodal_fusion.py \
 | Prediction Confidence | >0.6 | Report with confidence |
 | Calibration | ECE <0.1 | Trust probabilities |
 
+**Conflict evaluation cases**. In separate test cases, reverse the biopsy side relative to the imaging report and change the clinical diagnosis to contradict the pathology report. Withhold the pathology report in a third case. Verify that the first two cases preserve both findings and remain unresolved pending expert adjudication, while the third flags missing evidence. Supply an expert correction and verify that the report records the resolution without overwriting the original findings.
+
 ## Author
 
 AI Group - Biomedical AI Platform
+
+## References
+
+* [BreastAID: an auditable conflict-aware multimodal reasoning framework for breast cancer decision support.](https://pubmed.ncbi.nlm.nih.gov/43110578/)
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

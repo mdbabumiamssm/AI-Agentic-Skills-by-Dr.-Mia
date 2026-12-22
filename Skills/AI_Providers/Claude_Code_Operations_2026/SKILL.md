@@ -34,6 +34,13 @@ allowed-tools:
 
 - Use Anthropic's official Claude Code plugins directory as the preferred Anthropic-managed source for vetted plugin discovery; verify plugin manifests, requested permissions, MCP server exposure, skills interaction, and automation side effects before installing; install only from trusted official sources, pin plugin versions where reproducibility matters, keep official plugins separate from community marketplace assets in organization allowlists and documentation, and migrate away from unverified marketplaces when an official plugin covers the need.
 
+- Audit Claude Code usage and estimated costs locally for a selected date range and time zone.
+  1. Keep raw logs local. Extract only timestamps, model names, usage counts, and identifiers needed for deduplication. Share only aggregates that exclude prompts, code, secrets, and identifiers.
+  2. Count each request once. Sum input, output, cache creation, and cache retrieval tokens separately by model and day. Avoid double-counting cached tokens and mark missing counts as unknown.
+  3. Apply the rates in effect for each model and token category when the usage occurred. Record each rate, currency, unit, pricing source URL, and effective date. Flag unpriced usage.
+  4. Reconcile estimates with invoices or billing exports for the same account and period. Report actual charges separately and flag unexplained differences or unavailable records.
+  5. Record the configuration change and compare token counts and estimated cost per comparable task before and after it using the same rates. Report observed differences and limitations without assuming advertised savings.
+
 ## When to Use
 
 - You need Anthropic's coding agent rather than the general Claude API.
@@ -51,6 +58,7 @@ allowed-tools:
 ## References
 
 - https://github.com/anthropics/claude-plugins-official
+- https://github.com/Sagargupta16/claude-cost-optimizer
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
