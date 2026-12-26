@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T02:14:12.806045+00:00",
+  "generated_at": "2026-12-26T02:11:16.409443+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 818,
+  "total_skills": 823,
   "total_errors": 21,
   "skills": [
     {
@@ -704,6 +704,31 @@
       ]
     },
     {
+      "name": "agent-component-trust-boundaries",
+      "description": "Review agent harnesses when skills, persistent memory and MCP tools interact to verify that combining independently reviewed components preserves user authorization.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentComponentTrustBoundaries_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentComponentTrustBoundaries_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:03:48.143640+00:00",
+      "body_length": 7388,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Review checklist",
+        "Harmless regression fixtures",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "agent-memory-integrity-audit",
       "description": "Audit persistent agent memory against host transcript occurrences after retries, replays, merges, or restarts to detect loss, duplicate writes, ordering errors, and retention or privacy violations.",
       "tool_type": "",
@@ -838,7 +863,7 @@
       ],
       "file_path": "Skills/Agentic_AI/AgentVerificationLoopEvaluation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AgentVerificationLoopEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-23T02:06:34.769360+00:00",
+      "last_modified": "2026-12-23T02:14:17.167107+00:00",
       "body_length": 9658,
       "capabilities": [
         "Overview",
@@ -1162,7 +1187,7 @@
       ],
       "file_path": "Skills/Agentic_AI/CloudopsAgentBenchmarking_Agent/SKILL.md",
       "relative_path": "Agentic_AI/CloudopsAgentBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-23T02:07:13.376641+00:00",
+      "last_modified": "2026-12-23T02:14:17.167107+00:00",
       "body_length": 6504,
       "capabilities": [
         "Overview",
@@ -3086,6 +3111,31 @@
       ]
     },
     {
+      "name": "clinical-agent-safety-regression-gates",
+      "description": "Evaluate clinical AI revisions before deployment by measuring new errors, subgroup outcomes and abstentions on held-out patients, then test changes to the repair procedure independently.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
+      "relative_path": "Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:06:18.351977+00:00",
+      "body_length": 6509,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "clinical-cost-effectiveness-modeling",
       "description": "Build auditable cost-effectiveness models for clinical interventions, including AI-derived outcomes, with QALYs, ICERs, uncertainty analysis, validation, and human review.",
       "tool_type": "",
@@ -4310,6 +4360,29 @@
       "relative_path": "Data_Science/StatisticalConclusionAuditForDataAgents_Agent/SKILL.md",
       "last_modified": "2026-12-18T02:24:33.509415+00:00",
       "body_length": 8089,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "text-to-sql-semantic-regression-testing",
+      "description": "Test generated SQL against a reference filter by recombining observed column values into boundary cases that expose missing or overly restrictive conditions even when the original rows match.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Data_Science/TextToSqlSemanticRegressionTesting_Agent/SKILL.md",
+      "relative_path": "Data_Science/TextToSqlSemanticRegressionTesting_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:08:58.893898+00:00",
+      "body_length": 8266,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -14010,7 +14083,7 @@
       ],
       "file_path": "Skills/LLM_Research/RagFailureAttributionAndCostEvaluation_Agent/SKILL.md",
       "relative_path": "LLM_Research/RagFailureAttributionAndCostEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-23T02:04:53.207573+00:00",
+      "last_modified": "2026-12-23T02:14:17.168107+00:00",
       "body_length": 7859,
       "capabilities": [
         "Overview",
@@ -14177,7 +14250,7 @@
       ],
       "file_path": "Skills/MCP_Servers/BiomcpBiomedicalEvidenceRetrieval_Agent/SKILL.md",
       "relative_path": "MCP_Servers/BiomcpBiomedicalEvidenceRetrieval_Agent/SKILL.md",
-      "last_modified": "2026-12-23T02:12:25.657215+00:00",
+      "last_modified": "2026-12-23T02:14:17.168107+00:00",
       "body_length": 7304,
       "capabilities": [
         "Overview",
@@ -16295,6 +16368,30 @@
         "Antiseizure-Medication Validation",
         "Workflow",
         "Example Usage",
+        "References"
+      ]
+    },
+    {
+      "name": "faers-agentic-signal-investigation",
+      "description": "Investigate FAERS drug\u2013event reporting signals by checking case counts and disproportionality, profiling clinical context, and linking claims to FDA labels, PubMed and ClinicalTrials.gov for expert review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
+      "relative_path": "Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:04:41.115403+00:00",
+      "body_length": 8941,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Worked example \u2014 multiple myeloma",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -19979,6 +20076,29 @@
       "relative_path": "Skills_Automation/CrossAgentSkillConfigurationSync_Agent/SKILL.md",
       "last_modified": "2026-12-22T02:21:25.914119+00:00",
       "body_length": 6059,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "feedback-driven-skill-maintenance",
+      "description": "Analyze batches of authorized, privacy-screened conversational feedback to identify recurring procedure, knowledge, and skill selection errors and propose targeted, testable revisions for human review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:07:34.203256+00:00",
+      "body_length": 5850,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
