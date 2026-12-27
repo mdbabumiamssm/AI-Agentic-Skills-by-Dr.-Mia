@@ -41,6 +41,12 @@ allowed-tools:
   4. Reconcile estimates with invoices or billing exports for the same account and period. Report actual charges separately and flag unexplained differences or unavailable records.
   5. Record the configuration change and compare token counts and estimated cost per comparable task before and after it using the same rates. Report observed differences and limitations without assuming advertised savings.
 
+- Optionally use Testbud to validate `CLAUDE.md`, skills, subagents, and hooks.
+  1. Record the installed Testbud version. Check its CLI help and matching documentation for supported lint rules, behavioral tests, and report formats for each configuration type.
+  2. Run lint first, then run supported behavioral tests in fresh, isolated fixture directories. Use a temporary home, harmless hook stubs, and no production credentials. Define each test input and expected action or non-action.
+  3. Compare failures with a known-good fixture in the same environment. Report lint violations and reproducible behavior mismatches attributable to the configuration separately from runtime failures such as missing dependencies, authentication errors, or timeouts.
+  4. In CI, pin tool versions and rerun the same versioned fixtures. Archive a sanitized report with the commit, versions, commands, expected and observed results, and exit codes. Mark unsupported checks as skipped with a reason. Fail the job for defects, runtime failures, or required checks that could not run.
+
 ## When to Use
 
 - You need Anthropic's coding agent rather than the general Claude API.
@@ -59,6 +65,7 @@ allowed-tools:
 
 - https://github.com/anthropics/claude-plugins-official
 - https://github.com/Sagargupta16/claude-cost-optimizer
+- https://github.com/zernie/testbud
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

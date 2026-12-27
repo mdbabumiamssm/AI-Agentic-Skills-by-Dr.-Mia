@@ -53,6 +53,8 @@ Use this skill to evaluate, adapt, or explain the Microsoft Prior Authorization 
 
 10. **OncoClaim evaluation and expert review** - Procedures were elicited from five physicians through think-aloud sessions and reviewed by two additional specialists. Assess drug-level coverage classification accuracy on medical-record-based and deliberately evidence-removed cases against direct classification and a single prompt containing the expert procedure; examine variation by cancer type, incomplete-information handling, and processing time. The separate professional evaluation measured judgement accuracy before and after fixed AI assessments and explanations, including correct-to-incorrect changes; these are coverage-review outcomes, not evidence of treatment appropriateness or prospective authorization benefit. For local adaptation, retain the HIRA policy grounding described above, record the policy version and effective date applicable to each case, and require human adjudication of unsupported or disputed eligibility assessments. See OncoClaim in References.
 
+11. **PA-RA-Bench** - Consider PA-RA-Bench for external evaluation of rheumatoid arthritis prior authorization workflows. Before use, verify and document how to access the dataset and whether its terms permit the planned evaluation. Match each case to the payer policy version in effect on the request date. Extract and cite record evidence for each criterion, distinguish missing documentation from unmet criteria, and measure criterion-level agreement with reviewer judgments. Report false approvals and false denials separately against adjudicated decisions. Escalate incomplete or disputed cases to a reviewer and require human adjudication for all consequential decisions.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -75,3 +77,4 @@ Use this skill to evaluate, adapt, or explain the Microsoft Prior Authorization 
 - Microsoft Prior Authorization Multi-Agent Solution Accelerator: https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator
 - OncoClaim: an Expert-Informed LLM-based Clinical Decision Support System for Chemotherapeutic Agent Coverage Decisions. Methods: https://link.springer.com/article/10.1007/s10916-026-02497-9
 - OncoClaim, PubMed record (PMID 43139994; published December 5, 2026): https://pubmed.ncbi.nlm.nih.gov/43139994/
+- Benchmark for evaluating large language models in rheumatoid arthritis prior authorization: PA-RA-Bench. https://pubmed.ncbi.nlm.nih.gov/43226289/

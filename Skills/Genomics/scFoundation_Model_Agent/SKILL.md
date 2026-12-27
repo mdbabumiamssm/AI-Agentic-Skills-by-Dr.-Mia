@@ -56,6 +56,8 @@ The **scFoundation Model Agent** provides a unified interface to leverage state-
    4. Aggregate ensemble votes and call stable phenotype-associated subpopulations with confidence intervals.
    5. Output: cell-level phenotype scores, subpopulation cluster labels, and ensemble stability metrics.
 
+8. **LucaCell Evaluation**. Assess LucaCell as a candidate sequence-centric foundation model for cross-species single-cell analysis. Before documenting execution, verify supported species, checkpoint availability, code and weight licenses, input representation, and required gene identifiers. Compare cross-species cell type annotation and embedding transfer against UCE and other applicable models on the same held-out species or datasets. For each model and species, report gene coverage (genes retained out of genes measured) and mapping limitations, including unmapped or ambiguous identifiers.
+
 ## Supported Foundation Models
 
 | Model | Parameters | Training Data | Strengths |
@@ -214,6 +216,7 @@ python3 foundation_predict.py \
 ## References
 
 - Zhao Y, Pan X, Luo Z, Liu Q. Single-cell phenotype-associated subpopulation identification via transfer foundation model and statistical ensemble learning. BMC Biol. 2026 Apr 29. https://pubmed.ncbi.nlm.nih.gov/42050525/
+- LucaCell. https://github.com/LucaOne/LucaCell
 
 ## Author
 

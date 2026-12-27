@@ -82,6 +82,14 @@ Use this skill to decide whether an on-premises clinical LLM deployment is appro
 
 38. Deployment-condition provenance and regression gate: Apply the six conditions and endpoint definitions in capability 37 to a versioned validation matrix; report accuracy and each safety endpoint separately for every condition, with denominators and clinician-adjudicated labels. Preserve configuration provenance for model weights/version, quantization, serving software and hardware, prompt templates, evidence/corpus snapshots, retrieval and agentic settings, context limits, decoding parameters, and repeated-sampling counts/confidence calculation. Before release and after changes to any of these settings, rerun matched, condition-specific regression checks against the approved baseline, including recurrent harmful cases; assess accuracy, high-risk errors, unsafe answers, evidence contradictions, and dangerous overconfidence independently against predefined acceptance criteria. Keep clean evidence identified as an oracle upper bound and conflict evidence as its single-distractor variant. Improved accuracy must never substitute for passing safety checks or establish safer deployment (PubMed 43104005).
 
+39. Small clinical language model selection (PubMed 42821352). Use this evidence extraction matrix with one row per study, task, population, and model configuration. Keep local results in separate rows, label estimates, and mark missing evidence as “not reported”.
+
+    | Source and model | Model size | Task | Evaluation population | Hardware | Memory | Latency | Privacy | Baseline and task performance | Safety outcomes |
+    | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+    | Study or local run, version | Parameters and precision | Clinical use | Setting, sample size, subgroups | CPU/GPU and count | Peak RAM/VRAM (GB) | Time per request and load | PHI flows and controls | Comparator, metric and scores | Event types, counts and denominators |
+
+    Validate each candidate locally on representative cases against a task-appropriate baseline such as the current clinical workflow or an approved model. After quantization or any other deployment optimization, rerun the same cases under matched conditions on the target hardware. Record before-and-after values and changes in task performance, safety outcomes, memory use, and latency. Select only configurations that meet predefined clinical, safety, privacy, and resource requirements.
+
 ## Inputs / Outputs
 
 Inputs:
@@ -119,3 +127,4 @@ Outputs:
 - https://pubmed.ncbi.nlm.nih.gov/42062641/
 - PubMed 43104005. "Safety and accuracy diverge across deployment conditions in clinical large language models." npj Digital Medicine, 2026 Nov 27. https://pubmed.ncbi.nlm.nih.gov/43104005/ (paper: https://www.nature.com/articles/s41746-026-03455-y).
 - Deployment-condition provenance and regression evidence: https://pubmed.ncbi.nlm.nih.gov/43104005/
+- Small language models in clinical medicine: a systematic review of performance, safety, and deployment feasibility. https://pubmed.ncbi.nlm.nih.gov/42821352/

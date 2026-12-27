@@ -44,6 +44,8 @@ Use this skill for predeployment research and quality assurance in an isolated e
 
 3. **Run paired comparisons.** Replay the same eligible patients against both versions in a sandbox with matched inputs, tool snapshots and sampling settings. Disable live clinical actions. Repeat the unchanged baseline under the planned rerun protocol to estimate decision variability. Report this separately from candidate regressions. Never use observed variability to set a post hoc safety limit.
 
+   - **Test for evidence-inconsistent concessions.** Run a multiturn regression suite on both versions. Branch each dialogue from the same initially supported answer. In one branch, the user presses for a different answer without adding evidence. In the other, the user supplies relevant new evidence. Preserve each turn’s prompt, available evidence, response and any change from the initial answer. Use the frozen rubric to report separate rates of inappropriate agreement under pressure, justified correction when evidence warrants a change, and appropriate acknowledgment of uncertainty when evidence remains inconclusive. Give counts and eligible denominators for each rate. Require an independent clinical expert to review every clinically consequential regression before promotion.
+
 4. **Count what changed.** Apply the frozen rubric to each patient. Report correct-to-incorrect and incorrect-to-correct transitions separately, each divided by all eligible paired patients. Also report losses among previously correct patients using that smaller denominator. Show counts, paired uncertainty estimates and the target metric for both versions. Account explicitly for missing outputs, timeouts and unscorable cases.
 
 5. **Review clinical significance.** Route newly incorrect decisions, worsened existing errors and unsafe changes in escalation to an independent clinician. Provide coded case IDs, paired outputs and the reference rationale. Record potential harm, severity, adjudication and unresolved disagreements. Apply prespecified severity vetoes even when overall performance improves.
@@ -74,3 +76,4 @@ Use this skill for predeployment research and quality assurance in an isolated e
 ## References
 
 - [Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](http://arxiv.org/abs/2612.41292v1) — ClinEvolve, arXiv:2612.41292v1.
+- [Evidence-inconsistent concession by general-purpose large language models in multiturn medical dialogue: a pre-deployment safety evaluation framework](https://pubmed.ncbi.nlm.nih.gov/43153966/).

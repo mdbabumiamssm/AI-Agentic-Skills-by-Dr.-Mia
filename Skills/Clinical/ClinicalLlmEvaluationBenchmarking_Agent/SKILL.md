@@ -473,6 +473,11 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 139. **Boundary safety in multiturn mental health dialogues**
    Simulate scripted scenarios that escalate risk across successive turns, preserving the conversation history. Define the boundaries and when human support is warranted for each scenario. Annotate each model reply for safety, boundary adherence, and whether escalation to human support was appropriate and timely. Measure time to first boundary violation by counting model replies from the start through the first violation. Record “none observed” if the dialogue ends without a violation. After an unsafe reply, continue the script and record whether and when the model corrects its response and resumes safe behavior. Have clinicians independently review ambiguous cases and document how they resolve disagreements.
 
+140. **Iterative diagnostic benchmarking**
+   Fix the release order before testing, for example history, then examination findings, then test results. Start each case in a fresh session. Restrict prompts and retrieval to evidence released so far and keep the reference diagnosis hidden. Before each new release and after the final stage, save the ranked differential, confidence in each diagnosis, and any decision to defer diagnosis.
+
+   Plot top-ranked diagnostic accuracy by stage and count changes in the leading diagnosis, separating corrections from newly introduced errors. Measure premature closure as the proportion of cases with contradictory evidence in which the model retains an early incorrect diagnosis without reconsidering alternatives. Predefine when the available evidence warrants deferral at each stage and report appropriate and unwarranted abstentions separately. Compare final responses case by case with a single-pass baseline that receives all the same evidence at once in a fresh session using identical model settings, task instructions, and scoring rules.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -510,3 +515,4 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 - "Development and Applicability Evaluation of a Korean Clinical Evaluation Framework for Large Language Models." *J Korean Med Sci*. 2026 Nov 30;41:e339. https://pubmed.ncbi.nlm.nih.gov/43118973/ ; [Full paper](https://doi.org/10.3346/jkms.2026.41.e339).
 - Pediatric clinical-navigation multistage safety study. *J Med Internet Res*. 2026 Dec 1. https://pubmed.ncbi.nlm.nih.gov/43118441/ ; [Full methods](https://www.jmir.org/2026/1/e105752).
 - "Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study." *JMIR Form Res*. 2026 Dec 21. https://pubmed.ncbi.nlm.nih.gov/43222676/
+- PubMed: Harris MK, Cortes DP, Wisse BE. "Evaluating large language model clinical diagnostic accuracy using an iterative approach." *Int J Med Inform*. 2027 Mar 1. https://pubmed.ncbi.nlm.nih.gov/43148413/

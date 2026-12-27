@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T02:11:16.409443+00:00",
+  "generated_at": "2026-12-27T02:14:30.206425+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 823,
+  "total_skills": 827,
   "total_errors": 21,
   "skills": [
     {
@@ -379,6 +379,29 @@
       ]
     },
     {
+      "name": "bitrouter-inference-gateway-operations",
+      "description": "Configure and troubleshoot BitRouter for OpenAI and Anthropic clients, isolate provider credentials, and verify routing, fallback, compatibility, and cost with controlled requests.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/AI_Providers/BitrouterInferenceGatewayOperations_Agent/SKILL.md",
+      "relative_path": "AI_Providers/BitrouterInferenceGatewayOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-27T02:14:25.369388+00:00",
+      "body_length": 8168,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "claude-code-operations-2026",
       "description": "Operate Anthropic Claude Code across terminal use, agent teams, Agent SDK, GitHub Actions, plugins, and CI-based repository automation. Use when the main task is coding-agent execution, developer workflow acceleration, or repository-native automation with Anthropic tooling.",
       "tool_type": "",
@@ -390,8 +413,8 @@
       ],
       "file_path": "Skills/AI_Providers/Claude_Code_Operations_2026/SKILL.md",
       "relative_path": "AI_Providers/Claude_Code_Operations_2026/SKILL.md",
-      "last_modified": "2026-12-22T02:21:25.914119+00:00",
-      "body_length": 3453,
+      "last_modified": "2026-12-27T02:12:43.836684+00:00",
+      "body_length": 4559,
       "capabilities": [
         "Workflow",
         "Core Capabilities",
@@ -716,7 +739,7 @@
       ],
       "file_path": "Skills/Agentic_AI/AgentComponentTrustBoundaries_Agent/SKILL.md",
       "relative_path": "Agentic_AI/AgentComponentTrustBoundaries_Agent/SKILL.md",
-      "last_modified": "2026-12-26T02:03:48.143640+00:00",
+      "last_modified": "2026-12-26T02:11:18.141513+00:00",
       "body_length": 7388,
       "capabilities": [
         "Overview",
@@ -1120,6 +1143,29 @@
       "relative_path": "Agentic_AI/CherryStudioAgentWorkbench_Agent/SKILL.md",
       "last_modified": "2026-05-15T10:42:57.866870+00:00",
       "body_length": 3991,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "cherry-studio-agent-workspace-operations",
+      "description": "Configure and verify Cherry Studio agent workspaces, local and remote model routes, credentials, Skills, MCP tools, and computer use, then troubleshoot failures or check for changes after upgrades.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/CherryStudioAgentWorkspaceOperations_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/CherryStudioAgentWorkspaceOperations_Agent/SKILL.md",
+      "last_modified": "2026-12-27T02:10:59.051837+00:00",
+      "body_length": 8736,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -2579,6 +2625,29 @@
       ]
     },
     {
+      "name": "scenario-mcp-creative-asset-workflows",
+      "description": "Use Scenario MCP to select models, estimate costs, obtain spending approval, and generate and verify consistent image, video, audio, and 3D assets from authorized references.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/ScenarioMcpCreativeAssetWorkflows_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/ScenarioMcpCreativeAssetWorkflows_Agent/SKILL.md",
+      "last_modified": "2026-12-27T02:10:01.748591+00:00",
+      "body_length": 7879,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "security-agent-operations",
       "description": "Operate security-focused coding agents with scoped authorization, lab isolation, adversarial workflows, tool boundaries, and defensive validation inspired by Raptor.",
       "tool_type": "",
@@ -3123,8 +3192,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
-      "last_modified": "2026-12-26T02:06:18.351977+00:00",
-      "body_length": 6509,
+      "last_modified": "2026-12-27T02:06:18.587663+00:00",
+      "body_length": 7496,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3196,8 +3265,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:21:25.914119+00:00",
-      "body_length": 73775,
+      "last_modified": "2026-12-27T02:06:50.824276+00:00",
+      "body_length": 75069,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3806,8 +3875,31 @@
       ],
       "file_path": "Skills/Clinical/MicrosoftPriorAuthMultiAgentAccelerator_Agent/SKILL.md",
       "relative_path": "Clinical/MicrosoftPriorAuthMultiAgentAccelerator_Agent/SKILL.md",
-      "last_modified": "2026-12-08T02:03:36.904122+00:00",
-      "body_length": 7115,
+      "last_modified": "2026-12-27T02:03:42.977462+00:00",
+      "body_length": 7943,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "multilingual-clinical-text-deidentification",
+      "description": "De-identify Spanish, Catalan, and bilingual clinical notes and use the CARMINA benchmark as a reference to evaluate identifier detection, redaction consistency, residual disclosure risk, and clinical meaning.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
+      "relative_path": "Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
+      "last_modified": "2026-12-27T02:05:58.172771+00:00",
+      "body_length": 6647,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3864,8 +3956,8 @@
       ],
       "file_path": "Skills/Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
       "relative_path": "Clinical/OnPremClinicalLlmDeployment_Agent/SKILL.md",
-      "last_modified": "2026-12-01T14:25:41.855396+00:00",
-      "body_length": 20307,
+      "last_modified": "2026-12-27T02:09:10.663779+00:00",
+      "body_length": 21728,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -4381,7 +4473,7 @@
       ],
       "file_path": "Skills/Data_Science/TextToSqlSemanticRegressionTesting_Agent/SKILL.md",
       "relative_path": "Data_Science/TextToSqlSemanticRegressionTesting_Agent/SKILL.md",
-      "last_modified": "2026-12-26T02:08:58.893898+00:00",
+      "last_modified": "2026-12-26T02:11:18.141513+00:00",
       "body_length": 8266,
       "capabilities": [
         "Overview",
@@ -12650,8 +12742,8 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-05-03T04:02:56.944658+00:00",
-      "body_length": 7501,
+      "last_modified": "2026-12-27T02:11:40.147437+00:00",
+      "body_length": 8149,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -16384,7 +16476,7 @@
       ],
       "file_path": "Skills/Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
       "relative_path": "Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
-      "last_modified": "2026-12-26T02:04:41.115403+00:00",
+      "last_modified": "2026-12-26T02:11:18.141513+00:00",
       "body_length": 8941,
       "capabilities": [
         "Overview",
@@ -20097,7 +20189,7 @@
       ],
       "file_path": "Skills/Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
       "relative_path": "Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
-      "last_modified": "2026-12-26T02:07:34.203256+00:00",
+      "last_modified": "2026-12-26T02:11:18.141513+00:00",
       "body_length": 5850,
       "capabilities": [
         "Overview",
