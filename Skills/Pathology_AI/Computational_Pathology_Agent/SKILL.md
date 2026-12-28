@@ -52,6 +52,9 @@ This agent specializes in the analysis of Whole Slide Images (WSIs) for digital 
 7.  **Renal histology segmentation.** The published dual-branch method (PMID 43219674) trained two Segment Anything Model (SAM) adapters independently on PAS-stained biopsies. One used expert tubule masks and the other used leukocyte pseudo-labels derived from color and morphology.
     - Split patients into training, validation and test sets before tiling. At each annotation budget, compare supervised and semi-supervised SAM adaptation using identical expert labels per structure. Only the semi-supervised arm adds pseudo-labels from unlabeled training patches.
     - Audit a sample of pseudo-labels for missed cells and false positives with a pathologist. Exclude unreliable labels. On held-out patients, report Dice and IoU for tubule masks and cell-level precision, recall and F1 for leukocyte detection against independent expert annotations. Never use pseudo-labels as ground truth.
+8.  **Breast cancer molecular subtype prediction.** Evaluate spatial graph convolution on whole-slide images (PMID 42956631). Report image-derived subtype probabilities separately from experimentally measured subtypes used as reference labels.
+    - Record each tile’s center coordinates (x, y) in level-0 pixels. Within each slide, connect each tile to its *k* nearest neighbors by Euclidean distance and record *k*. Use graph convolutions to aggregate neighboring tile features, then pool the node embeddings to predict slide-level probabilities.
+    - Compare against spatially independent attention pooling without coordinates or edges, using identical tile features and patient splits. Split patients before tiling so training, validation and test sets share no patients. Evaluate both models on held-out patients and an independent external domain, such as another hospital. Report discrimination and per-subtype calibration curves separately for each model and domain.
 
 ## Usage
 ```python
@@ -76,5 +79,6 @@ path_agent.extract_patches(patch_size=256, level=1)
 ## References
 - Petäinen L, Väyrynen JP, Böhm J, Ruusuvuori P, Ahtiainen M. dMMR prediction from colorectal cancer histopathology: Leveraging non-tumor and low-magnification regions. Comput Methods Programs Biomed. 2026 Jun. https://pubmed.ncbi.nlm.nih.gov/41875848/
 - Jeong H, Choi G, Cho H, Park NJ, Go H, Lee S. Dual-branch semi-supervised adaptation of segment anything model for renal tubule and leukocyte analysis. J Pathol Inform. 2027 Jan. https://pubmed.ncbi.nlm.nih.gov/43219674/
+- Fernández-Martín C, Kiraz U, Janssen EAM, Naranjo V, Silva-Rodriguez J, et al. Spatial context-aware breast cancer molecular subtype prediction in whole-slide images using graph convolutional networks: Cross-domain evaluation. Comput Methods Programs Biomed. 2027 Jan. https://pubmed.ncbi.nlm.nih.gov/42956631/
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

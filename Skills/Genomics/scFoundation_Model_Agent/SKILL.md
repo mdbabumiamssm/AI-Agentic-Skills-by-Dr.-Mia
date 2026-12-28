@@ -56,7 +56,9 @@ The **scFoundation Model Agent** provides a unified interface to leverage state-
    4. Aggregate ensemble votes and call stable phenotype-associated subpopulations with confidence intervals.
    5. Output: cell-level phenotype scores, subpopulation cluster labels, and ensemble stability metrics.
 
-8. **LucaCell Evaluation**. Assess LucaCell as a candidate sequence-centric foundation model for cross-species single-cell analysis. Before documenting execution, verify supported species, checkpoint availability, code and weight licenses, input representation, and required gene identifiers. Compare cross-species cell type annotation and embedding transfer against UCE and other applicable models on the same held-out species or datasets. For each model and species, report gene coverage (genes retained out of genes measured) and mapping limitations, including unmapped or ambiguous identifiers.
+8. **LucaCell Evaluation**. Assess LucaCell as a candidate sequence-centric foundation model for cross-species single-cell analysis. Before documenting usage, verify released checkpoints, supported organisms, licenses for code and weights, required input formats, and gene identifiers.
+
+   - Compare LucaCell's sequence-centric representation with those of UCE and other applicable models for cell type annotation and embedding transfer. Use the same held-out species and consistent cell type annotations across models. For each model and species, report gene coverage as genes retained out of all genes measured. Count unmapped and ambiguous identifiers separately and exclude unresolved mappings from the retained count.
 
 ## Supported Foundation Models
 

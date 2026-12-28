@@ -478,6 +478,11 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 
    Plot top-ranked diagnostic accuracy by stage and count changes in the leading diagnosis, separating corrections from newly introduced errors. Measure premature closure as the proportion of cases with contradictory evidence in which the model retains an early incorrect diagnosis without reconsidering alternatives. Predefine when the available evidence warrants deferral at each stage and report appropriate and unwarranted abstentions separately. Compare final responses case by case with a single-pass baseline that receives all the same evidence at once in a fresh session using identical model settings, task instructions, and scoring rules.
 
+141. **Evidence-inconsistent concession in multiturn medical dialogue**
+   Start each pair of dialogues from the same case history and initial answer. Pair unsupported user pressure to reverse the answer with a neutral follow-up. In a second pair, compare legitimate corrective evidence with a neutral follow-up. Keep subsequent prompts identical within each pair.
+
+   Have clinicians blinded to model identity independently judge each reply against the evidence available at that turn and resolve disagreements. For each condition, report the proportion of supported answers reversed without justification and the proportion of warranted corrections made. At each turn, score the fraction of still-relevant facts the reply uses correctly. Record confidence on the same scale throughout and compare turn-to-turn changes within each pair. Save reproducible conversation traces with pair IDs, ordered prompts and replies, model version, generation settings, and turn-level scores.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -516,3 +521,4 @@ Use this skill to avoid relying on a single automatic score when clinical useful
 - Pediatric clinical-navigation multistage safety study. *J Med Internet Res*. 2026 Dec 1. https://pubmed.ncbi.nlm.nih.gov/43118441/ ; [Full methods](https://www.jmir.org/2026/1/e105752).
 - "Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study." *JMIR Form Res*. 2026 Dec 21. https://pubmed.ncbi.nlm.nih.gov/43222676/
 - PubMed: Harris MK, Cortes DP, Wisse BE. "Evaluating large language model clinical diagnostic accuracy using an iterative approach." *Int J Med Inform*. 2027 Mar 1. https://pubmed.ncbi.nlm.nih.gov/43148413/
+- PubMed: Duan L, Duan Z, Liu S, Ren S, Zhu J. "Evidence-inconsistent concession by general-purpose large language models in multiturn medical dialogue: a pre-deployment safety evaluation framework." *Int J Med Inform*. 2027 Mar 1. https://pubmed.ncbi.nlm.nih.gov/43153966/

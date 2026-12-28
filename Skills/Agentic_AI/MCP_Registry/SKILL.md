@@ -21,6 +21,13 @@ allowed-tools:
 
 # MCP Registry (2026)
 
+## Core Capabilities
+
+- **Progressive tool loading** — Generate TypeScript interfaces and wrappers only for MCP tools on an explicit allowlist. Load each tool’s interface and wrapper on demand.
+  - Verify generated types against the server’s current input and declared output schemas. After server changes, regenerate the wrappers and interfaces and recheck them before use.
+  - Enforce the allowlist at execution time, scope credentials and resource access to the task, and propagate tool and transport errors to the caller.
+  - Before relying on advertised token savings, benchmark the same tasks with progressive loading and direct tool exposure. Compare context tokens, end-to-end latency, task success rate, and time spent maintaining generated wrappers after server changes.
+
 ## Workflow
 
 1. Read `references/sources.md` and confirm the current MCP concepts, transports, registry surface, and server patterns.
@@ -43,5 +50,8 @@ allowed-tools:
 - Include one auth or approval assumption.
 - Include one validation step for registry discovery or tool invocation.
 
+## References
+
+- [mcp-execution](https://github.com/bug-ops/mcp-execution)
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
