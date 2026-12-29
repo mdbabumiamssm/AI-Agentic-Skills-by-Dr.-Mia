@@ -56,9 +56,10 @@ The **scFoundation Model Agent** provides a unified interface to leverage state-
    4. Aggregate ensemble votes and call stable phenotype-associated subpopulations with confidence intervals.
    5. Output: cell-level phenotype scores, subpopulation cluster labels, and ensemble stability metrics.
 
-8. **LucaCell Evaluation**. Assess LucaCell as a candidate sequence-centric foundation model for cross-species single-cell analysis. Before documenting usage, verify released checkpoints, supported organisms, licenses for code and weights, required input formats, and gene identifiers.
+8. **LucaCell Evaluation**. Assess LucaCell as a sequence-centric alternative to UCE for cross-species single-cell analysis. Before adding usage examples, verify the task-specific checkpoint and sequence embeddings, supported organisms, code and weight licenses, and documented requirements for per-cell expression profiles and gene identifiers.
 
-   - Compare LucaCell's sequence-centric representation with those of UCE and other applicable models for cell type annotation and embedding transfer. Use the same held-out species and consistent cell type annotations across models. For each model and species, report gene coverage as genes retained out of all genes measured. Count unmapped and ambiguous identifiers separately and exclude unresolved mappings from the retained count.
+   - Compare how LucaCell, UCE and other candidates represent genes. Record which sequences, identifier vocabularies or ortholog mappings each requires, which species each supports and how each handles unmatched genes. For each model and species, report gene coverage as genes retained out of all genes measured. Count unmapped and ambiguous identifiers separately and exclude unresolved mappings from the retained count.
+   - Evaluate cell type annotation and embedding transfer by holding out one species at a time from downstream training and tuning. Use the same cells, preprocessing and cell type labels across methods. Fit the same classifier on each model's embeddings. Compare macro-F1 per held-out species against biological baselines such as marker gene scoring and nearest-centroid classification using one-to-one ortholog expression.
 
 ## Supported Foundation Models
 
@@ -192,7 +193,7 @@ python3 foundation_predict.py \
 | Use Case | Recommended Model | Reason |
 |----------|-------------------|--------|
 | General annotation | scGPT | Broad training, robust |
-| Cross-species | UCE | Species-agnostic embeddings |
+| Cross-species | UCE or LucaCell (candidate) | Compare UCE's species-agnostic embeddings with LucaCell's sequence-centric approach. |
 | Perturbation | scGPT | Best perturbation performance |
 | GRN inference | Geneformer | Attention → regulatory links |
 | Large-scale | scFoundation | Efficient, scalable |
@@ -218,7 +219,7 @@ python3 foundation_predict.py \
 ## References
 
 - Zhao Y, Pan X, Luo Z, Liu Q. Single-cell phenotype-associated subpopulation identification via transfer foundation model and statistical ensemble learning. BMC Biol. 2026 Apr 29. https://pubmed.ncbi.nlm.nih.gov/42050525/
-- LucaCell. https://github.com/LucaOne/LucaCell
+- LucaCell, a sequence-centric foundation model for cross-species single-cell analysis. https://github.com/LucaOne/LucaCell
 
 ## Author
 

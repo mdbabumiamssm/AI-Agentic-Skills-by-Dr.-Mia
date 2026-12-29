@@ -57,6 +57,8 @@ Use this skill to evaluate, adapt, or explain the Microsoft Prior Authorization 
 
 12. **Rheumatoid arthritis decision review** - In local evaluations informed by PA-RA-Bench, test scenarios with missing documentation and measure overall decision agreement against adjudicated outcomes. Trace each inappropriate denial to the relevant policy criterion and check for overlooked evidence or missing documentation treated as a failed criterion. Escalate every ambiguous case to a human reviewer before issuing a decision.
 
+13. **Rheumatoid arthritis test scenarios** - With PA-RA-Bench as a candidate evaluation reference, test otherwise identical requests before and after a policy change. Verify the policy version applied on each request date. Repeat with a required document missing and with conflicting evidence. Check that each criterion cites the relevant record passages or identifies the evidence gap and that ambiguous cases reach a human reviewer. Against adjudicated reference decisions, count erroneous approvals, erroneous denials, and appropriate deferrals separately. Count a deferral as appropriate only when the reference decision also calls for deferral.
+
 ## Inputs / Outputs
 
 **Inputs**

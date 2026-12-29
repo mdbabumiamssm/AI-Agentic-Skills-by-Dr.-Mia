@@ -64,6 +64,8 @@ Maintain shared definitions in one versioned source and generate the configurati
 
    **Two-host check.** In isolated fixtures, map `$PROJECT` to `/work/app` on host A and `/srv/app` on host B. Sync the same skill update to both. Verify that resource paths resolve, the skill definitions match after normalizing the roots, and each host retains its original editor setting. Restore the saved values on both hosts and verify that the managed fields match their pre-sync values and both editor settings remain unchanged.
 
+8. **Audit with Toolport (optional).** Before and after sync, use Toolport to take a read-only inventory of each client's configuration. Compare both inventories with the expected settings for that host to detect drift. Check that each client can access its intended skills and verify its local MCP gateway assignments. Report plaintext credential findings by location only, with all values redacted. Review proposed changes before applying them and preserve host-specific overrides during reconciliation.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -82,3 +84,4 @@ Maintain shared definitions in one versioned source and generate the configurati
 
 - [Chemaclass/agnostic-ai](https://github.com/Chemaclass/agnostic-ai) provides the shared-source model for distributing agents, skills, rules, and hooks across AI tools.
 - [funkadelic/claude-nomad](https://github.com/funkadelic/claude-nomad) describes path remapping and per-host overrides for Claude Code.
+- [btsouth/toolport](https://github.com/btsouth/toolport) covers agent configuration checks, plaintext secrets, drift, skills, and a local MCP gateway.

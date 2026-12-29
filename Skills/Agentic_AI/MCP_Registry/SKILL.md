@@ -27,6 +27,9 @@ allowed-tools:
   - Verify generated types against the server’s current input and declared output schemas. After server changes, regenerate the wrappers and interfaces and recheck them before use.
   - Enforce the allowlist at execution time, scope credentials and resource access to the task, and propagate tool and transport errors to the caller.
   - Before relying on advertised token savings, benchmark the same tasks with progressive loading and direct tool exposure. Compare context tokens, end-to-end latency, task success rate, and time spent maintaining generated wrappers after server changes.
+- **Federated tool discovery** — GeneFoundry Router exposes 30 biomedical MCP servers through one Streamable HTTP endpoint. It namespaces tools as `<namespace>_<tool>` to avoid naming collisions and ranks search results with BM25.
+  - Record each identifier’s upstream server and original tool name. Before invocation, check the gateway’s input and declared output schemas for compatibility with the upstream definitions. If a server is unavailable, flag its tools, report the outage, and keep healthy servers searchable.
+  - Test `search_tools` with “search gnomAD genes for BRCA1” (expect `gnomad_search_genes`) and “find genes for HPO phenotype HP:0001250” (expect `hpo_get_genes_for_phenotype`). Report top-1 accuracy as exact matches out of two, count duplicate names across the full catalog before and after namespacing, and measure median search latency in milliseconds over repeated queries, excluding tool execution.
 
 ## Workflow
 
@@ -53,5 +56,6 @@ allowed-tools:
 ## References
 
 - [mcp-execution](https://github.com/bug-ops/mcp-execution)
+- [GeneFoundry Router](https://github.com/berntpopp/genefoundry-router)
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

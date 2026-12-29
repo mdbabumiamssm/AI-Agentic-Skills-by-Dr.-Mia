@@ -55,6 +55,9 @@ This agent specializes in the analysis of Whole Slide Images (WSIs) for digital 
 8.  **Breast cancer molecular subtype prediction.** Evaluate spatial graph convolution on whole-slide images (PMID 42956631). Report image-derived subtype probabilities separately from experimentally measured subtypes used as reference labels.
     - Record each tile’s center coordinates (x, y) in level-0 pixels. Within each slide, connect each tile to its *k* nearest neighbors by Euclidean distance and record *k*. Use graph convolutions to aggregate neighboring tile features, then pool the node embeddings to predict slide-level probabilities.
     - Compare against spatially independent attention pooling without coordinates or edges, using identical tile features and patient splits. Split patients before tiling so training, validation and test sets share no patients. Evaluate both models on held-out patients and an independent external domain, such as another hospital. Report discrimination and per-subtype calibration curves separately for each model and domain.
+9.  **Controlled field-of-view evaluation of pathology foundation models.** Keep patient-level training, validation and test splits fixed across encoders and conditions (PMID 43118756).
+    - Record physical tissue coverage (width × height in µm), native microns per pixel, tile dimensions in pixels, magnification and resizing transformations separately. For each resize, log the input and output dimensions and effective microns per pixel.
+    - Compare encoders at the same tile centers in two experiments. First, match physical fields of view and vary resolution. Then match input pixel budgets and vary tissue coverage. Report held-out performance by tissue context in both experiments to distinguish resolution effects from the contribution of surrounding tissue.
 
 ## Usage
 ```python
@@ -80,5 +83,6 @@ path_agent.extract_patches(patch_size=256, level=1)
 - Petäinen L, Väyrynen JP, Böhm J, Ruusuvuori P, Ahtiainen M. dMMR prediction from colorectal cancer histopathology: Leveraging non-tumor and low-magnification regions. Comput Methods Programs Biomed. 2026 Jun. https://pubmed.ncbi.nlm.nih.gov/41875848/
 - Jeong H, Choi G, Cho H, Park NJ, Go H, Lee S. Dual-branch semi-supervised adaptation of segment anything model for renal tubule and leukocyte analysis. J Pathol Inform. 2027 Jan. https://pubmed.ncbi.nlm.nih.gov/43219674/
 - Fernández-Martín C, Kiraz U, Janssen EAM, Naranjo V, Silva-Rodriguez J, et al. Spatial context-aware breast cancer molecular subtype prediction in whole-slide images using graph convolutional networks: Cross-domain evaluation. Comput Methods Programs Biomed. 2027 Jan. https://pubmed.ncbi.nlm.nih.gov/42956631/
+- Su F. Resolution and tissue context across eight pathology foundation models: A controlled field-of-view study. Comput Biol Med. 2027 Jan 1. https://pubmed.ncbi.nlm.nih.gov/43118756/
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

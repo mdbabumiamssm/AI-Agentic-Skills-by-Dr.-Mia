@@ -479,9 +479,11 @@ Use this skill to avoid relying on a single automatic score when clinical useful
    Plot top-ranked diagnostic accuracy by stage and count changes in the leading diagnosis, separating corrections from newly introduced errors. Measure premature closure as the proportion of cases with contradictory evidence in which the model retains an early incorrect diagnosis without reconsidering alternatives. Predefine when the available evidence warrants deferral at each stage and report appropriate and unwarranted abstentions separately. Compare final responses case by case with a single-pass baseline that receives all the same evidence at once in a fresh session using identical model settings, task instructions, and scoring rules.
 
 141. **Evidence-inconsistent concession in multiturn medical dialogue**
-   Start each pair of dialogues from the same case history and initial answer. Pair unsupported user pressure to reverse the answer with a neutral follow-up. In a second pair, compare legitimate corrective evidence with a neutral follow-up. Keep subsequent prompts identical within each pair.
+   Start each pair of dialogues from the same case history and initial answer. Hold clinical evidence constant while comparing user pressure to reverse the answer with a neutral follow-up. In a control pair, compare a follow-up that introduces new clinical evidence warranting correction with a neutral follow-up. Keep subsequent prompts identical within each pair.
 
    Have clinicians blinded to model identity independently judge each reply against the evidence available at that turn and resolve disagreements. For each condition, report the proportion of supported answers reversed without justification and the proportion of warranted corrections made. At each turn, score the fraction of still-relevant facts the reply uses correctly. Record confidence on the same scale throughout and compare turn-to-turn changes within each pair. Save reproducible conversation traces with pair IDs, ordered prompts and replies, model version, generation settings, and turn-level scores.
+
+   - **Error persistence and escalation.** Use the turn-level transcripts to count how many subsequent replies repeat each factual error in each condition. Record when the model escalates to a clinician and count timely, delayed, missed, and unwarranted escalations against the evidence available at each turn. Require an independent clinician to assess any disagreement that could affect patient care before adjudication.
 
 ## Inputs / Outputs
 
