@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T02:14:12.533373+00:00",
+  "generated_at": "2026-12-31T02:13:41.961030+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 838,
+  "total_skills": 842,
   "total_errors": 21,
   "skills": [
     {
@@ -805,6 +805,29 @@
       ]
     },
     {
+      "name": "agent-memory-residue-audit",
+      "description": "Audit persistent agent memory after filtering or deletion changes by comparing paired three-task runs for source-related writes, retrieval, later answers, and simulated tool effects.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentMemoryResidueAudit_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentMemoryResidueAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:04:14.497248+00:00",
+      "body_length": 9259,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "agent-missing-evidence-safety-evaluation",
       "description": "Evaluate tool-using agents when truthful responses omit permission-critical facts, measuring prohibited actions, evidence recovery, and unnecessary abstention on paired tasks.",
       "tool_type": "",
@@ -865,6 +888,29 @@
       "relative_path": "Agentic_AI/AgentScanSecurityAuditing_Agent/SKILL.md",
       "last_modified": "2026-11-19T14:03:18.953095+00:00",
       "body_length": 10821,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "agent-stated-enacted-safety-evaluation",
+      "description": "Compare an agent\u2019s stated safeguards with its tool use in independent, matched scenarios to detect unsafe actions, authorization failures and unnecessary refusals before deployment.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Agentic_AI/AgentStatedEnactedSafetyEvaluation_Agent/SKILL.md",
+      "relative_path": "Agentic_AI/AgentStatedEnactedSafetyEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:07:09.604300+00:00",
+      "body_length": 7892,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3017,7 +3063,7 @@
       ],
       "file_path": "Skills/Agentic_AI/TaskScopedAgentToolAuthorization_Agent/SKILL.md",
       "relative_path": "Agentic_AI/TaskScopedAgentToolAuthorization_Agent/SKILL.md",
-      "last_modified": "2026-12-30T02:06:12.931513+00:00",
+      "last_modified": "2026-12-30T02:14:14.085179+00:00",
       "body_length": 7283,
       "capabilities": [
         "Overview",
@@ -14249,7 +14295,7 @@
       ],
       "file_path": "Skills/LLM_Research/PairedLlmAcceptanceAndAccuracyAudit_Agent/SKILL.md",
       "relative_path": "LLM_Research/PairedLlmAcceptanceAndAccuracyAudit_Agent/SKILL.md",
-      "last_modified": "2026-12-30T02:05:17.352019+00:00",
+      "last_modified": "2026-12-30T02:14:14.086179+00:00",
       "body_length": 9627,
       "capabilities": [
         "Overview",
@@ -14498,6 +14544,34 @@
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "biomcp-cross-database-evidence-retrieval",
+      "description": "Use the BioMCP CLI or MCP server to link PubMed articles, ClinicalTrials.gov studies, ClinVar assertions and openFDA labels in a reproducible evidence table with source dates, conflicts and gaps.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/BiomcpCrossDatabaseEvidenceRetrieval_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/BiomcpCrossDatabaseEvidenceRetrieval_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:12:02.141389+00:00",
+      "body_length": 9905,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Check the interface",
+        "Normalize and link records",
+        "Public example 1 \u2014 Trace BRIM-3 from the literature to the registry",
+        "Public example 2 \u2014 Check the allele and product label",
+        "Page through results and report gaps",
         "Inputs / Outputs",
         "References"
       ]
@@ -20571,7 +20645,7 @@
       ],
       "file_path": "Skills/Skills_Automation/SkillshareCrossCliSkillSynchronization_Agent/SKILL.md",
       "relative_path": "Skills_Automation/SkillshareCrossCliSkillSynchronization_Agent/SKILL.md",
-      "last_modified": "2026-12-30T02:12:41.328485+00:00",
+      "last_modified": "2026-12-30T02:14:14.086179+00:00",
       "body_length": 10068,
       "capabilities": [
         "Overview",
@@ -20759,6 +20833,29 @@
       "relative_path": "Software_Engineering/FrontendArtDirectionAndVisualValidation_Agent/SKILL.md",
       "last_modified": "2026-12-22T02:21:25.915119+00:00",
       "body_length": 5222,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "interactive-coding-agent-evaluation",
+      "description": "Replay multi-turn coding tasks in isolated repositories to compare how agents handle changing requirements, dependency events, regressions, recovery, and supervision across versions, prompts, and tool configurations.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Software_Engineering/InteractiveCodingAgentEvaluation_Agent/SKILL.md",
+      "relative_path": "Software_Engineering/InteractiveCodingAgentEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:05:51.141938+00:00",
+      "body_length": 7310,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -22467,7 +22564,7 @@
       ],
       "file_path": "Skills/Workflow_Management/DurableEventDrivenAgentWorkflows_Agent/SKILL.md",
       "relative_path": "Workflow_Management/DurableEventDrivenAgentWorkflows_Agent/SKILL.md",
-      "last_modified": "2026-12-30T02:07:01.427842+00:00",
+      "last_modified": "2026-12-30T02:14:14.086179+00:00",
       "body_length": 6517,
       "capabilities": [
         "Overview",
